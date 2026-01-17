@@ -1,0 +1,9 @@
+Model A,Model B,"n01 (A wrong, B correct)","n10 (A correct, B wrong)",p_value
+Rule-based (char-map),Identity (copy),0,7,0.015625
+Rule-based (char-map),Rule-based (global replace),0,17,1.52587890625e-05
+Rule-based (char-map),Neural Seq2Seq (greedy),8,3,0.2265625
+Rule-based (char-map),Neural Seq2Seq (beam top1),9,3,0.14599609375
+Rule-based (char-map),Neural + CHD (top-k fallback),9,1,0.021484375
+Rule-based (char-map),Neural constrained (skeleton match),9,1,0.021484375
+Rule-based (char-map),Neural constrained (beam FST),9,3,0.14599609375
+Rule-based (char-map),google/byt5-small (fine-tuned),3,11,0.057373046875

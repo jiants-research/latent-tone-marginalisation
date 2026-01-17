@@ -1,0 +1,88 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "name": "ASR_DATA_DIR exists",
+      "status": "OK",
+      "detail": "/kaggle/working/cv-corpus-24.0-2025-12-05/ewo"
+    },
+    {
+      "name": "clips/ exists",
+      "status": "OK",
+      "detail": "/kaggle/working/cv-corpus-24.0-2025-12-05/ewo/clips"
+    },
+    {
+      "name": "TRAIN_TSV exists",
+      "status": "OK",
+      "detail": "/kaggle/working/cv-corpus-24.0-2025-12-05/ewo/train.tsv"
+    },
+    {
+      "name": "DEV_TSV exists",
+      "status": "OK",
+      "detail": "/kaggle/working/cv-corpus-24.0-2025-12-05/ewo/dev.tsv"
+    },
+    {
+      "name": "TEST_TSV exists",
+      "status": "OK",
+      "detail": "/kaggle/working/cv-corpus-24.0-2025-12-05/ewo/test.tsv"
+    },
+    {
+      "name": "TONALIZER_CSV exists",
+      "status": "OK",
+      "detail": "/kaggle/input/multlingual-asr-research/Pichon-to-essono data.csv"
+    },
+    {
+      "name": "TRAIN: schema ok",
+      "status": "OK",
+      "detail": "rows=307, text_col='sentence'"
+    },
+    {
+      "name": "TRAIN: sampled audio files exist",
+      "status": "OK",
+      "detail": "checked=50"
+    },
+    {
+      "name": "DEV: schema ok",
+      "status": "OK",
+      "detail": "rows=288, text_col='sentence'"
+    },
+    {
+      "name": "DEV: sampled audio files exist",
+      "status": "OK",
+      "detail": "checked=50"
+    },
+    {
+      "name": "TEST: schema ok",
+      "status": "OK",
+      "detail": "rows=288, text_col='sentence'"
+    },
+    {
+      "name": "TEST: sampled audio files exist",
+      "status": "OK",
+      "detail": "checked=50"
+    },
+    {
+      "name": "TONALIZER_SRC_COL ok",
+      "status": "OK",
+      "detail": "pichon"
+    },
+    {
+      "name": "TONALIZER_TGT_COL ok",
+      "status": "OK",
+      "detail": "essono"
+    },
+    {
+      "name": "TONALIZER_CSV non-empty pairs",
+      "status": "OK",
+      "detail": "pairs_nonempty=338/338"
+    },
+    {
+      "name": "TONALIZER_CSV target has diacritics",
+      "status": "OK",
+      "detail": "sample_with_marks=64/100"
+    }
+  ],
+  "device": "cuda",
+  "cuda_available": true,
+  "torch_version": "2.8.0+cu126"
+}

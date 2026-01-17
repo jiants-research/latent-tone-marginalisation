@@ -1,0 +1,6 @@
+category,count,proportion
+Correct,24,0.6857142857142857
+Diacritic-only,7,0.2
+Vowel substitution,2,0.05714285714285714
+Other substitution,1,0.02857142857142857
+Insertion/Deletion,1,0.02857142857142857

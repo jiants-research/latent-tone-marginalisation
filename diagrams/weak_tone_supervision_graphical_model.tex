@@ -1,0 +1,41 @@
+%\begin{figure}[t]
+\centering
+
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[
+  node distance=14mm and 16mm,
+  latent/.style={draw, circle, inner sep=2pt, minimum size=8mm},
+  obs/.style={draw, circle, inner sep=2pt, minimum size=8mm, fill=black!7},
+  arrow/.style={-Latex, line width=0.6pt},
+  note/.style={align=left}
+]
+
+\node[obs] (x) {$\mathbf{x}$};
+\node[obs, right=of x] (y) {$\mathbf{y}$};
+
+\node[latent, above=of y] (s) {$s$};
+\node[latent, below=of y] (d) {$d$};
+
+\draw[arrow] (x) -- (s);
+\draw[arrow] (x) -- (d);
+\draw[arrow] (s) -- (y);
+\draw[arrow] (d) -- (y);
+
+\node[note, right=12mm of s, text width=0.42\linewidth] (n1) {\small
+$s$: segmental skeleton\\
+$\;\;\;$often observed via orthography};
+\node[note, right=12mm of d, text width=0.42\linewidth] (n2) {\small
+$d$: tone/diacritics\\
+$\;\;\;$weakly observed (missing/noisy)};
+
+\end{tikzpicture}%
+} % end resizebox
+
+\vspace{0.5ex}
+\begin{minipage}{\linewidth}
+\small \textbf{Weak tone supervision:} transcripts frequently specify $s$ reliably while $d$ is sparse or inconsistently marked.
+\end{minipage}
+
+%\caption{Weak supervision view: the acoustic signal $\mathbf{x}$ contains both segmental ($s$) and tonal/diacritic ($d$) information, but $d$ may be missing or noisy in text labels $\mathbf{y}$.}
+%\label{fig:weak_supervision_graph}
+%\end{figure}

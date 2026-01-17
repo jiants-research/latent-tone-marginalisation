@@ -1,0 +1,3072 @@
+[
+  {
+    "id": 0,
+    "skeleton": "kulu nye ai asǝlǝg naa",
+    "candidates": [
+      [
+        "kulu nye ai asǝlǝg naa",
+        -0.1220905682128135
+      ]
+    ]
+  },
+  {
+    "id": 1,
+    "skeleton": "yi wa yen nda dzama nyina",
+    "candidates": [
+      [
+        "yi wa yen nda dzama nyina",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 2,
+    "skeleton": "zǝ nye ai kulu naa a kulu a man tad eyə bii awu zie ya bidi bi toa",
+    "candidates": [
+      [
+        "zǝ nye ai kulu naa a kulu a man tad eyə bii awu zie ya bidi bi toa",
+        -0.5862335614968174
+      ]
+    ]
+  },
+  {
+    "id": 3,
+    "skeleton": "ye ngə wayi wu və otam yən bəkon",
+    "candidates": [
+      [
+        "ye ngə wayi wu və otam yən bəkon",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 4,
+    "skeleton": "mə nga kom wa kad nə a nə minal",
+    "candidates": [
+      [
+        "mə nga kom wa kad nə a nə minal",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 5,
+    "skeleton": "o laŋanǝ o boo zulǝyaŋ",
+    "candidates": [
+      [
+        "o laŋanǝ o boo zulǝyaŋ",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 6,
+    "skeleton": "ndɔ a ngabɔ naa abəl a ngabə tǝlə zəə a falag",
+    "candidates": [
+      [
+        "ndɔ a ngabɔ naa abəl a ngabə tǝ̀lə zəə a falag",
+        -0.03278982282299084
+      ]
+    ]
+  },
+  {
+    "id": 7,
+    "skeleton": "man bəti anə a mod a diŋ bad asu te ebug avuman eyɔŋ dzi asu enyiŋ ba nyiŋ ai bod ya kə ya toŋ ebug anyaŋ",
+    "candidates": [
+      [
+        "man bəti anə a mod a diŋ bad asu te ebug avuman eyɔŋ dzi asu enyiŋ ba nyiŋ ai bod ya kə ya toŋ ebug anyaŋ",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 8,
+    "skeleton": "malom bə bie bam mɔni bidi ai enyi məbala",
+    "candidates": [
+      [
+        "malom bə bie bam mɔni bidi ai enyi məbala",
+        -0.2231435513142097
+      ]
+    ]
+  },
+  {
+    "id": 9,
+    "skeleton": "alug təgə ai alugu bisie bi mɔ biben və avɔl avɔl",
+    "candidates": [
+      [
+        "alug təgə ai alugu bisie bi mɔ biben və avɔl avɔl",
+        -0.03922071315328127
+      ]
+    ]
+  },
+  {
+    "id": 10,
+    "skeleton": "məluməna mə te mə ngasugəlan a koɛn ai abɔ minlo mi tɔ anə məkwe",
+    "candidates": [
+      [
+        "məluməna mə te mə ngasugəlan a koɛn ai abɔ minlo mi tɔ anə məkwe",
+        -0.048790164169432056
+      ]
+    ]
+  },
+  {
+    "id": 11,
+    "skeleton": "budugi mis mə dug wa",
+    "candidates": [
+      [
+        "budugi mis mə dug wa",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 12,
+    "skeleton": "ntaɛn ya ndabiaŋ atɔm anə kan ebɛ e wi wa naŋ ai e wi o tələ",
+    "candidates": [
+      [
+        "ntaɛn ya ndabiaŋ atɔm anə kan ebɛ e wi wa naŋ ai e wi o tələ",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 13,
+    "skeleton": "minlo mi fol mi awu hm angəngəmə da akalɛn atɔm fol e ngalɛdə e ligi bifəl",
+    "candidates": [
+      [
+        "minlo mi fol mi awu hm angəngəmə da akalɛn atɔm fol e ngalɛdə e ligi bifəl",
+        -0.657196116274287
+      ]
+    ]
+  },
+  {
+    "id": 14,
+    "skeleton": "zǝǝ nyaa a kana sɔŋ nye naa a mbaa fɔɔ e vom osǝ a atoban ai kabad ngǝ ntomba və anyab",
+    "candidates": [
+      [
+        "zǝǝ nyaa a kana sɔŋ nye naa a mbaa fɔɔ e vom osǝ a atoban ai kabad ngǝ ntomba və anyab",
+        -0.07446251922355891
+      ]
+    ]
+  },
+  {
+    "id": 15,
+    "skeleton": "ndo hm kulu a dugan nyoan nye naa",
+    "candidates": [
+      [
+        "ndo hm kulu a dugan nyoan nye naa",
+        -0.3452341195270232
+      ]
+    ]
+  },
+  {
+    "id": 16,
+    "skeleton": "minton mi bie tə wumu ngɔn",
+    "candidates": [
+      [
+        "minton mi bie tə wumu ngɔn",
+        -0.048790164169432056
+      ]
+    ]
+  },
+  {
+    "id": 17,
+    "skeleton": "minga anə məvul ndəm esil",
+    "candidates": [
+      [
+        "minga anə məvul ndəm esil",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 18,
+    "skeleton": "e manyaŋ wɔm nyina a diŋ ma angondo",
+    "candidates": [
+      [
+        "e manyaŋ wɔm nyina a diŋ ma ángōndó",
+        -0.44802472252696035
+      ]
+    ]
+  },
+  {
+    "id": 19,
+    "skeleton": "a ndǝŋə hm nala ndɔ nkɔg o akǝ sɔ",
+    "candidates": [
+      [
+        "a ndǝŋə hm nala ndɔ nkɔg o akǝ sɔ",
+        -0.1823215567939546
+      ]
+    ]
+  },
+  {
+    "id": 20,
+    "skeleton": "ndɔ hm me adzo naa mii kobo ai madzaŋ zǝə mii kad fǝg bia elig betada",
+    "candidates": [
+      [
+        "ndɔ hm me adzo naa mii kobo ai madzaŋ zǝə mii kad fǝg bia elig betada",
+        -0.03278982282299084
+      ]
+    ]
+  },
+  {
+    "id": 21,
+    "skeleton": "və e dzam bia yəm a nə na eyɔŋ ongəgəma te a nyiinə ya a ekob si a bye nsul o wa zu bonde okɔn",
+    "candidates": [
+      [
+        "və e dzam bia yəm a nə na eyɔŋ ongəgəma te a nyiinə ya a ekob si a bye nsul o wa zu bonde okɔn",
+        -0.05129329438755058
+      ]
+    ]
+  },
+  {
+    "id": 22,
+    "skeleton": "zǝə a mana hm liŋan ndo a alom sili kulu naa yǝ a mbǝ fad abel a dzal die",
+    "candidates": [
+      [
+        "zǝə a mana hm liŋan ndo a alom sili kulu naa yǝ a mbǝ fad abel a dzal die",
+        -0.21394926443676807
+      ]
+    ]
+  },
+  {
+    "id": 23,
+    "skeleton": "esia nye naa",
+    "candidates": [
+      [
+        "esia nye naa",
+        -0.07446251922355891
+      ]
+    ]
+  },
+  {
+    "id": 24,
+    "skeleton": "a mvu a man taa",
+    "candidates": [
+      [
+        "a mvu a man taa",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 25,
+    "skeleton": "ndɔ a akə kwi a sɔŋ dzie",
+    "candidates": [
+      [
+        "ndɔ a akə kwi a sɔŋ dzie",
+        -0.1823215567939546
+      ]
+    ]
+  },
+  {
+    "id": 26,
+    "skeleton": "ngə mi ngənan tə kad ndian fon mə katəya nsom",
+    "candidates": [
+      [
+        "ngə mi ngənan tə kad ndian fon mə katəya nsom",
+        -0.048790164169432056
+      ]
+    ]
+  },
+  {
+    "id": 27,
+    "skeleton": "abog yǝ naa bə akuli mom mə zəə vǝ otu otu kulu a kama nye naa za akyaɛ dzam adi ye nyia zǝə a avoŋan otu",
+    "candidates": [
+      [
+        "abog yǝ naa bə akuli mɔm mə zəə vǝ otu otu kulu a kama nye naa za akyaɛ dzam adi ye nyia zǝə a avoŋan otu",
+        -0.4425624634875852
+      ]
+    ]
+  },
+  {
+    "id": 28,
+    "skeleton": "liigi hm e vom o ayǝan ai wa vili mǝ ke ya",
+    "candidates": [
+      [
+        "liigi hm e vom o ayǝan ai wa vili mǝ ke ya",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 29,
+    "skeleton": "batsidi a mana hm sɔ dzye a nsəŋ zǝə a ludǝtu",
+    "candidates": [
+      [
+        "batsidi a mana hm sɔ dzyē a nsəŋ zǝə a ludǝtu",
+        -0.8266785731844679
+      ]
+    ]
+  },
+  {
+    "id": 30,
+    "skeleton": "mbol batsidi a nganyanga kom abui",
+    "candidates": [
+      [
+        "mbol batsidi a nganyanga kom abui",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 31,
+    "skeleton": "mayi nə madi man dzom ziŋ",
+    "candidates": [
+      [
+        "mayi nə madi man dzom ziŋ",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 32,
+    "skeleton": "bininga ba bələna ai dze eyoŋ ba kəlɔg",
+    "candidates": [
+      [
+        "bininga ba bələna ai dze eyoŋ ba kəlɔg",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 33,
+    "skeleton": "naa zǝə a wu zǝə a waag ya",
+    "candidates": [
+      [
+        "naa zǝə a wu zǝə a waag ya",
+        -0.03278982282299084
+      ]
+    ]
+  },
+  {
+    "id": 34,
+    "skeleton": "mod anə mod evam sə ane",
+    "candidates": [
+      [
+        "mod anə mod evam sə ane",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 35,
+    "skeleton": "e mɔn nyɔ a mana wulu a ngaa naŋ a kɔbɔgɔ fɔɔ fəg a saŋ saŋ saŋ",
+    "candidates": [
+      [
+        "e mɔn nyɔ a mana wulu a ngaa naŋ a kɔbɔgɔ fɔɔ fəg a saŋ saŋ saŋ",
+        -0.13353139262452263
+      ]
+    ]
+  },
+  {
+    "id": 36,
+    "skeleton": "mə sə kig mvɔi nden",
+    "candidates": [
+      [
+        "mə sə kig mvɔi nden",
+        -0.40546510810816444
+      ]
+    ]
+  },
+  {
+    "id": 37,
+    "skeleton": "mə nga loe nya wam nden məlu mə lal",
+    "candidates": [
+      [
+        "mə nga loe nya wam nden məlu mə lal",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 38,
+    "skeleton": "ndɔ hm amos di a azu kə ai mod vala ban nye təgə daŋ mbəŋ ngə abe",
+    "candidates": [
+      [
+        "ndɔ hm amos di a azu kə ai mod vala ban nye təgə daŋ mbəŋ ngə abe",
+        -0.7392742273098936
+      ]
+    ]
+  },
+  {
+    "id": 39,
+    "skeleton": "nkɔg kig naa mimbyɛ",
+    "candidates": [
+      [
+        "nkɔg kig naa mimbyɛ",
+        -0.03278982282299084
+      ]
+    ]
+  },
+  {
+    "id": 40,
+    "skeleton": "nga nziziŋ wama o azu ma kɔb va ana",
+    "candidates": [
+      [
+        "nga nziziŋ wama o azu ma kɔb va ana",
+        -0.04255961441879589
+      ]
+    ]
+  },
+  {
+    "id": 41,
+    "skeleton": "e man tsid a atimbi a olam nga awu a nsom",
+    "candidates": [
+      [
+        "e man tsid a atimbi a olam nga awu a nsom",
+        -0.33647223662121295
+      ]
+    ]
+  },
+  {
+    "id": 42,
+    "skeleton": "minlo mi te e mi mi adaŋ yene mi lodo e vom ndyɛn o nə",
+    "candidates": [
+      [
+        "minlo mi te e mi mi adaŋ yene mi lodo e vom ndyɛn o nə",
+        -0.19516065667772822
+      ]
+    ]
+  },
+  {
+    "id": 43,
+    "skeleton": "mə sə kig mintag ai wa wa yəm tə fə nala",
+    "candidates": [
+      [
+        "mə sə kig mintag ai wa wa yəm tə fə nala",
+        -0.1823215567939546
+      ]
+    ]
+  },
+  {
+    "id": 44,
+    "skeleton": "akol a eban e zulǝyaŋ",
+    "candidates": [
+      [
+        "akol a eban e zulǝyaŋ",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 45,
+    "skeleton": "mə nə dzwe na ataŋga",
+    "candidates": [
+      [
+        "mə nə dzwe na ataŋga",
+        -0.05129329438755058
+      ]
+    ]
+  },
+  {
+    "id": 46,
+    "skeleton": "mənyu mə bod mə nga kpe ndzom",
+    "candidates": [
+      [
+        "mənyu mə bod mə nga kpe ndzom",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 47,
+    "skeleton": "kulu a zu amu a sə kig dzam bɔ tə so bii bi hm nye vala ebu bu",
+    "candidates": [
+      [
+        "kulu a zu amu a sə kig dzam bɔ tə so bii bi hm nye vala ebu bu",
+        -0.12852145854310393
+      ]
+    ]
+  },
+  {
+    "id": 48,
+    "skeleton": "ndɔ batsidi a ngadzye a nsǝŋ adzo a vyɛɛ vǝ kul o yonoŋ ndɔ bə akǝ kad kulu bo ai nye naa",
+    "candidates": [
+      [
+        "ndɔ batsidi a ngadzye a nsǝŋ adzo a vyɛɛ̂ vǝ kul o yonoŋ ndɔ bə akǝ kad kulu bo ai nye naa",
+        -0.1220905682128135
+      ]
+    ]
+  },
+  {
+    "id": 49,
+    "skeleton": "ndɔ hm fɔɔ mfad mevom a nganguan mbim mɔngɔ a dugan ai wɔ a dzal a ngeakə a atoŋ eza ndoŋ awu",
+    "candidates": [
+      [
+        "ndɔ hm fɔɔ mfad mevom a nganguan mbim mɔngɔ a dugan ai wɔ a dzal a ngeakə a atoŋ eza ndoŋ awu",
+        -0.3772942311414681
+      ]
+    ]
+  },
+  {
+    "id": 50,
+    "skeleton": "anɔn ai tsid bya nyiŋ a məfan",
+    "candidates": [
+      [
+        "anɔn ai tsid bya nyiŋ a məfan",
+        -0.1823215567939546
+      ]
+    ]
+  },
+  {
+    "id": 51,
+    "skeleton": "za a nǝ ai byem bite",
+    "candidates": [
+      [
+        "za a nǝ ai byem bite",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 52,
+    "skeleton": "a bə kəlǝg mana vis mǝtsɔ a sɔŋ dzie",
+    "candidates": [
+      [
+        "a bə kəlǝg mana vis mǝtsɔ a sɔŋ dzie",
+        -0.13353139262452263
+      ]
+    ]
+  },
+  {
+    "id": 53,
+    "skeleton": "eyɔŋ ngab bɛ yə a ekob ai e nyi osu yə a e lada ai dzə bi a tadi na bi aweme təgɛ ete nala o a sugəlɛn fol kɔm esə",
+    "candidates": [
+      [
+        "eyɔŋ ngab bɛ yə a ekob ai e nyi osu yə a e lada ai dzə bi a tadi na bi aweme təgɛ ete nala o a sugəlɛn fol kɔm esə",
+        -1.3053080504983512
+      ]
+    ]
+  },
+  {
+    "id": 54,
+    "skeleton": "təgə fəg wog dzom",
+    "candidates": [
+      [
+        "təgə fəg wog dzom",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 55,
+    "skeleton": "bod bəkɔs bakad kə batɔbɔ a mimbil anə ngɔl kada",
+    "candidates": [
+      [
+        "bod bəkɔs bakad kə batɔbɔ a mimbil anə ngɔl kada",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 56,
+    "skeleton": "vogolo mbol bə sogo ai nye a mvus",
+    "candidates": [
+      [
+        "vogolo mbol bə sogo ai nye a mvus",
+        -0.041672696400568074
+      ]
+    ]
+  },
+  {
+    "id": 57,
+    "skeleton": "eyɔŋ a kui ya a nda a dii man dzom awɔi",
+    "candidates": [
+      [
+        "eyɔŋ a kui ya a nda a dii man dzom awɔi",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 58,
+    "skeleton": "batsidi a ngaanyian a zen",
+    "candidates": [
+      [
+        "batsidi a ngaanyian a zen",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 59,
+    "skeleton": "o ku mbǝg mbǝg zulǝyan",
+    "candidates": [
+      [
+        "o ku mbǝg mbǝg zulǝyan",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 60,
+    "skeleton": "mod a bobo fəg e dzam osu və e dzi mvua",
+    "candidates": [
+      [
+        "mod a bobo fəg e dzam osu və e dzi mvua",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 61,
+    "skeleton": "dzom e andǝgələ fɔɔ ma",
+    "candidates": [
+      [
+        "dzom e andǝgələ fɔɔ ma",
+        -0.04255961441879589
+      ]
+    ]
+  },
+  {
+    "id": 62,
+    "skeleton": "a a abəbə a ele abəl dzie naa tǝgə fəg ai tɔ ngǝŋ",
+    "candidates": [
+      [
+        "a a abəbə a ele abəl dzie naa tǝgə fəg ai tɔ ngǝŋ",
+        -0.4382549309311553
+      ]
+    ]
+  },
+  {
+    "id": 63,
+    "skeleton": "mod abələ fəg fili nkɔbɔ",
+    "candidates": [
+      [
+        "mod abələ fəg fili nkɔbɔ",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 64,
+    "skeleton": "ndo kulu a akǝ təbǝ a zaŋ nsəŋ nye naa ekye a batsidi a mvog tad yə mvende ya zen ya a bekon e no mǝkya məbɛ",
+    "candidates": [
+      [
+        "ndo kulu a akǝ təbǝ a zaŋ nsəŋ nye naa ekye a batsidi a mvog tad yə mvende ya zen ya a bekon e no mǝkya məbɛ",
+        -0.1220905682128135
+      ]
+    ]
+  },
+  {
+    "id": 65,
+    "skeleton": "ndɔ lə azu bɔ naa e mɔn mvua nyɔ a ke dzib tsid a osab man bəkon",
+    "candidates": [
+      [
+        "ndɔ lə azu bɔ naa e mɔn mvua nyɔ a ke dzib tsid a osab man bəkon",
+        -0.21511137961694543
+      ]
+    ]
+  },
+  {
+    "id": 66,
+    "skeleton": "ndo kulu a ngadugan a dzal die abum findim dulu a kadag nye",
+    "candidates": [
+      [
+        "ndo kulu a ngadugan a dzal die abum findim dulu a kadag nye",
+        -0.08930074538982266
+      ]
+    ]
+  },
+  {
+    "id": 67,
+    "skeleton": "zəə a seme nyia kulu abui ai abəŋ bidi",
+    "candidates": [
+      [
+        "zəə a seme nyia kulu abui ai abəŋ bidi",
+        -0.2707716003034643
+      ]
+    ]
+  },
+  {
+    "id": 68,
+    "skeleton": "mawad a bisye bye a kad bələna ai bikie məsen ngɔg nsələg simen mbɔdɔgɔ məndie",
+    "candidates": [
+      [
+        "mawad a bisye bye a kad bələna ai bikie məsen ngɔg nsələg simen mbɔdɔgɔ məndie",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 69,
+    "skeleton": "nsol esye wa yanga mod emen",
+    "candidates": [
+      [
+        "nsol esye wa yanga mod emen",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 70,
+    "skeleton": "kiŋ enə ngul ai bitil",
+    "candidates": [
+      [
+        "kiŋ enə ngul ai bitil",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 71,
+    "skeleton": "mədzo ya nnəm wa kɔbɔ anyu tə kɔbɔ məsə",
+    "candidates": [
+      [
+        "mədzo ya nnəm wa kɔbɔ anyu tə kɔbɔ məsə",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 72,
+    "skeleton": "otana babǝla a ayǝlə",
+    "candidates": [
+      [
+        "otana babǝla a ayǝlə",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 73,
+    "skeleton": "a kǝə we nkog a banda kulu a vas nye enam",
+    "candidates": [
+      [
+        "a kǝə we nkog a banda kulu a vas nye enam",
+        -0.8514407974367195
+      ]
+    ]
+  },
+  {
+    "id": 74,
+    "skeleton": "ndɔ hm a nə naa",
+    "candidates": [
+      [
+        "ndɔ hm a nə naa",
+        -0.03278982282299084
+      ]
+    ]
+  },
+  {
+    "id": 75,
+    "skeleton": "fol e man yə afag",
+    "candidates": [
+      [
+        "fol e man yə afag",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 76,
+    "skeleton": "awɔla afe bɛn dili a mod nyi",
+    "candidates": [
+      [
+        "awɔla afe bɛn dili a mod nyi",
+        -0.1823215567939546
+      ]
+    ]
+  },
+  {
+    "id": 77,
+    "skeleton": "e mam mə ti ai e mod a mbəgə yə a ongəngəma",
+    "candidates": [
+      [
+        "e mam mə ti ai e mod a mbəgə yə a ongəngəma",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 78,
+    "skeleton": "ngɔn esə ya mbu ebələ eyole",
+    "candidates": [
+      [
+        "ngɔn esə ya mbu ebələ eyole",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 79,
+    "skeleton": "ndɔ kulu emen a afudubu a nkwe nkwe o dzyee",
+    "candidates": [
+      [
+        "ndɔ kulu emen a afudubu a nkwe nkwe o dzyee",
+        -0.04762804898925459
+      ]
+    ]
+  },
+  {
+    "id": 80,
+    "skeleton": "ngǝ lǝ kǝ nalǝ a osu",
+    "candidates": [
+      [
+        "ngǝ lǝ kǝ nalǝ a osu",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 81,
+    "skeleton": "mimfas mi okɔn a biləmbə",
+    "candidates": [
+      [
+        "mimfas mi okɔn a biləmbə",
+        -0.048790164169432056
+      ]
+    ]
+  },
+  {
+    "id": 82,
+    "skeleton": "mod minal tə kad e foe dzie",
+    "candidates": [
+      [
+        "mod minal tə kad e foe dzie",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 83,
+    "skeleton": "minnǝm mi saligi bod ai mintye",
+    "candidates": [
+      [
+        "minnǝm mi saligi bod ai mintye",
+        -0.048790164169432056
+      ]
+    ]
+  },
+  {
+    "id": 84,
+    "skeleton": "nala a abɔbɛn ai mye osu ye a ntugəlɛn o a tɔbɔ kɔm",
+    "candidates": [
+      [
+        "nala a abɔbɛn ai mye osu ye a ntugəlɛn o a tɔbɔ kɔm",
+        -0.1823215567939546
+      ]
+    ]
+  },
+  {
+    "id": 85,
+    "skeleton": "nkod eban ya ngondzanga tada a ngalig zulǝyan",
+    "candidates": [
+      [
+        "nkod eban ya ngondzanga tada a ngalig zulǝyan",
+        -0.2876820724517809
+      ]
+    ]
+  },
+  {
+    "id": 86,
+    "skeleton": "kulu nyaa dzabag a atin eson wos a udzogo vala nye təgə yəm kə mbil",
+    "candidates": [
+      [
+        "kulu nyaa dzabag a atin eson wos a udzogo vala nye təgə yəm kə mbil",
+        -0.08930074538982266
+      ]
+    ]
+  },
+  {
+    "id": 87,
+    "skeleton": "tə tele te tele",
+    "candidates": [
+      [
+        "tə tele te tele",
+        -0.6729444732424258
+      ]
+    ]
+  },
+  {
+    "id": 88,
+    "skeleton": "tə tele tə tele",
+    "candidates": [
+      [
+        "tə tele tə tele",
+        -0.6729444732424258
+      ]
+    ]
+  },
+  {
+    "id": 89,
+    "skeleton": "ndo kulu a ngakag esani nye naa zǝə man tada a a mbǝ kig zəzə man mod a mbə mengi mengi mod a ayean ai esani nen",
+    "candidates": [
+      [
+        "ndo kulu a ngakag esani nye naa zǝə man tada a a mbǝ kig zəzə man mod a mbə mengi mengi mod a ayean ai esani nen",
+        -0.4097726406645944
+      ]
+    ]
+  },
+  {
+    "id": 90,
+    "skeleton": "a ngaabɛ a vǝǝ kulu abɛ da",
+    "candidates": [
+      [
+        "a ngaabɛ a vǝǝ kulu abɛ da",
+        -0.04762804898925459
+      ]
+    ]
+  },
+  {
+    "id": 91,
+    "skeleton": "te mod a ambada nə soŋ e abombo e yoo",
+    "candidates": [
+      [
+        "te mod a ambada nə soŋ e abombo e yoo",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 92,
+    "skeleton": "a man ekob a budi fol mkpamag ndaləga o ngənə angəngab nyɔl o akwi a məkug mə fol",
+    "candidates": [
+      [
+        "a man ekob a budi fol mkpamag ndaləga o ngənə angəngab nyɔl o akwi a məkug mə fol",
+        -0.8266785731844679
+      ]
+    ]
+  },
+  {
+    "id": 93,
+    "skeleton": "mod osə anə ngul ya fol nnam abiali woe",
+    "candidates": [
+      [
+        "mod osə anə ngul ya fol nnam abiali woe",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 94,
+    "skeleton": "osɔn o ngaayi nyian ai nye a si ndɔ bə ngakaan",
+    "candidates": [
+      [
+        "osɔn o ngaayi nyian ai nye a si ndɔ bə ngakaan",
+        -0.041672696400568074
+      ]
+    ]
+  },
+  {
+    "id": 95,
+    "skeleton": "e nda nyi e nə mbə ya abəŋ",
+    "candidates": [
+      [
+        "e nda nyi e nə mbə ya abəŋ",
+        -0.1823215567939546
+      ]
+    ]
+  },
+  {
+    "id": 96,
+    "skeleton": "o ndzi naa ndɔ batsidi a ngavaɛ ai loe a kɛɛ kɛe kɛɛ tǝgǝ ai avǝǝ lǝ nam",
+    "candidates": [
+      [
+        "o ndzi naa ndɔ batsidi a ngavaɛ ai loe a kɛɛ kɛé kɛɛ tǝgǝ ai avǝǝ lǝ nam",
+        -0.03278982282299084
+      ]
+    ]
+  },
+  {
+    "id": 97,
+    "skeleton": "ndɔŋ okɔn ai mimfasɛn mi nyɔl mi ayaan asu yə naa dɔbəda a tsig ai ndi esə na mod a akɔn fwa atɔm",
+    "candidates": [
+      [
+        "ndɔŋ okɔn ai mimfasɛn mi nyɔl mi ayaan asu yə naa dɔbəda a tsíg ai ndi esə na mod a akɔn fwa atɔm",
+        -1.162492698561132
+      ]
+    ]
+  },
+  {
+    "id": 98,
+    "skeleton": "ma sye a nsina amos osə",
+    "candidates": [
+      [
+        "ma sye a nsina amos osə",
+        -0.1760910070433185
+      ]
+    ]
+  },
+  {
+    "id": 99,
+    "skeleton": "zǝǝ a dugan fǝg nye kǝ bwe",
+    "candidates": [
+      [
+        "zǝǝ a dugan fǝg nye kǝ bwe",
+        -0.2648162477147778
+      ]
+    ]
+  },
+  {
+    "id": 100,
+    "skeleton": "bevag be ngaateg bevag be ngaatie ai",
+    "candidates": [
+      [
+        "bevag be ngaateg bevag be ngaatie ai",
+        -1.2122716071406312
+      ]
+    ]
+  },
+  {
+    "id": 101,
+    "skeleton": "sikulu a bɔ na bi yem a mam mənə mbəŋ bi fyal e ma mənə abe",
+    "candidates": [
+      [
+        "sikulu a bɔ na bi yem a mam mənə mbəŋ bi fyal e ma mənə abe",
+        -0.39543788642711875
+      ]
+    ]
+  },
+  {
+    "id": 102,
+    "skeleton": "ma zu we ai manyaŋ wama",
+    "candidates": [
+      [
+        "ma zu we ai manyaŋ wama",
+        -0.39923455835752836
+      ]
+    ]
+  },
+  {
+    "id": 103,
+    "skeleton": "kulu nye naa mǝ ayəbǝ mǝ ayi wa dugan sɔ yen a mvus mǝlu mǝbɛ bii toane tele mbol bii ayi bɔ",
+    "candidates": [
+      [
+        "kulu nye naa mǝ ayəbǝ mǝ ayi wa dugan sɔ yen a mvus mǝlu mǝbɛ bii toane tele mbol bii ayi bɔ",
+        -0.6817063561482362
+      ]
+    ]
+  },
+  {
+    "id": 104,
+    "skeleton": "nkul o ngaayon kəŋ kəŋ kəŋ kəŋ kəŋ",
+    "candidates": [
+      [
+        "nkul o ngaayon kəŋ kəŋ kəŋ kəŋ kəŋ",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 105,
+    "skeleton": "kada ekan ba log adzal deo",
+    "candidates": [
+      [
+        "kada ekan ba log adzal deo",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 106,
+    "skeleton": "o bagǝdan ai mod o yəməŋ nye ndan",
+    "candidates": [
+      [
+        "o bagǝdan ai mod o yəməŋ nye ndan",
+        -0.041672696400568074
+      ]
+    ]
+  },
+  {
+    "id": 107,
+    "skeleton": "mayi nə ma kə a edug",
+    "candidates": [
+      [
+        "mayi nə ma kə a edug",
+        -0.04255961441879589
+      ]
+    ]
+  },
+  {
+    "id": 108,
+    "skeleton": "otana a yǝlǝ anǝ angoge",
+    "candidates": [
+      [
+        "otana a yǝlǝ anǝ angoge",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 109,
+    "skeleton": "a ngaake a adzəŋ e voom a akǝ tɔbɔ",
+    "candidates": [
+      [
+        "a ngaake a adzəŋ e voom a akǝ tɔbɔ",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 110,
+    "skeleton": "ndɔ a adugan nɔŋ mod mfe naa a ke nye lədə a edzii məlam",
+    "candidates": [
+      [
+        "ndɔ a adugan nɔŋ mod mfe naa a ke nye lədə a edzii məlam",
+        -0.07446251922355891
+      ]
+    ]
+  },
+  {
+    "id": 111,
+    "skeleton": "ve da osusua ye naa me atie mina",
+    "candidates": [
+      [
+        "ve da osusua ye naa me atie mina",
+        -0.03278982282299084
+      ]
+    ]
+  },
+  {
+    "id": 112,
+    "skeleton": "ba akodan kulu mod edinga a nyal a kpag basə ba sili eyoŋ dzidzia və naa zǝ a ne ve",
+    "candidates": [
+      [
+        "ba akodan kulu mod edinga a nyal a kpag basə ba sili eyoŋ dzidzia və naa zǝ a ne ve",
+        -0.08041787181224543
+      ]
+    ]
+  },
+  {
+    "id": 113,
+    "skeleton": "kiŋ esə y ayi nkəmbə",
+    "candidates": [
+      [
+        "kiŋ esə y ayi nkəmbə",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 114,
+    "skeleton": "kabinda a bɔ bisye ya mbomolan",
+    "candidates": [
+      [
+        "kabinda a bɔ bisye ya mbomolan",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 115,
+    "skeleton": "e ngob nyina dza ndaŋ abɔad",
+    "candidates": [
+      [
+        "e ngob nyina dza ndaŋ abɔad",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 116,
+    "skeleton": "a sas nlo ai məsɔ ya mbil",
+    "candidates": [
+      [
+        "a sas nlo ai məsɔ ya mbil",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 117,
+    "skeleton": "mvɔ ai nlɛdɛn bi ngatoŋ",
+    "candidates": [
+      [
+        "mvɔ ai nlɛdɛn bi ngatoŋ",
+        -0.03922071315328127
+      ]
+    ]
+  },
+  {
+    "id": 118,
+    "skeleton": "ndɔ otana a ake kwi abe nyia mvi nye ai nye naa",
+    "candidates": [
+      [
+        "ndɔ otana a ake kwi abe nyia mvi nye ai nye naa",
+        -0.5216003237322913
+      ]
+    ]
+  },
+  {
+    "id": 119,
+    "skeleton": "ma sigan mod dzal a tele ma osu",
+    "candidates": [
+      [
+        "ma sigan mod dzal a tele ma osu",
+        -0.4215914654588047
+      ]
+    ]
+  },
+  {
+    "id": 120,
+    "skeleton": "si ban zǝə bə andəŋ ai dɔ mi",
+    "candidates": [
+      [
+        "si ban zǝə bə andəŋ ai dɔ mi",
+        -0.27193371548364176
+      ]
+    ]
+  },
+  {
+    "id": 121,
+    "skeleton": "abog binanga a nə bia ai mfi dze",
+    "candidates": [
+      [
+        "abog binanga a nə bia ai mfi dze",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 122,
+    "skeleton": "zǝə a aku a nkad",
+    "candidates": [
+      [
+        "zǝə a aku a nkad",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 123,
+    "skeleton": "kulu a ngakǝ yen kosi ai alu ndɔ kosi a ngafag nye mod mbil a tiege a sɔŋ a kələg kwi a ndɛ kulu a etede",
+    "candidates": [
+      [
+        "kulu a ngakǝ yen kosi ai alu ndɔ kosi a ngafag nye mod mbil a tiege a sɔŋ a kələg kwi a ndɛ kulu a etede",
+        -0.31925035117303185
+      ]
+    ]
+  },
+  {
+    "id": 124,
+    "skeleton": "səm fə anə mod abələ ngul atɔbɔ e vom ayi",
+    "candidates": [
+      [
+        "səm fə anə mod abələ ngul atɔbɔ e vom ayi",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 125,
+    "skeleton": "tita mbembə ngoge aa tad",
+    "candidates": [
+      [
+        "tita mbembə ngoge aa tad",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 126,
+    "skeleton": "a yən mis mə bod anə məloŋ mə nkoe",
+    "candidates": [
+      [
+        "a yən mis mə bod anə məloŋ mə nkoe",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 127,
+    "skeleton": "a mana hm fad mǝbǝl nnye a akǝ nyɔ",
+    "candidates": [
+      [
+        "a mana hm fad mǝbǝl nnye a akǝ nyɔ",
+        -0.13353139262452263
+      ]
+    ]
+  },
+  {
+    "id": 128,
+    "skeleton": "ndo kulu a akam a tsogo aloŋ a ngafudi a nkwe",
+    "candidates": [
+      [
+        "ndo kulu a akam a tsogo aloŋ a ngafudi a nkwe",
+        -0.04762804898925459
+      ]
+    ]
+  },
+  {
+    "id": 129,
+    "skeleton": "bǝtada bə tsig naa a adzib ya abui ndɔ hm bə ligi ai nye we",
+    "candidates": [
+      [
+        "bǝtada bə tsíg naa a adzib ya abui ndɔ hm bə ligi ai nye we",
+        -1.6839004316576593
+      ]
+    ]
+  },
+  {
+    "id": 130,
+    "skeleton": "ndo zəə a akə sɔ a a ngakǝ a awulu",
+    "candidates": [
+      [
+        "ndo zəə a akə sɔ a a ngakǝ a awulu",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 131,
+    "skeleton": "a təbə fɔɔ nye naa ngul dzie e ne tego ai nnyie a nǝ dzam bagǝ tsid ese tɔ zog emen ndɔ batsidi",
+    "candidates": [
+      [
+        "a təbə fɔɔ nye naa ngul dzie e ne tego ai nnyie a nǝ dzam bagǝ tsid ese tɔ zɔ́g emen ndɔ batsidi",
+        -0.6622491841256779
+      ]
+    ]
+  },
+  {
+    "id": 132,
+    "skeleton": "a bələ na a kələ kui a sikulu owola",
+    "candidates": [
+      [
+        "a bələ na a kələ kui a sikulu owola",
+        -0.05129329438755058
+      ]
+    ]
+  },
+  {
+    "id": 133,
+    "skeleton": "bɔn ya abum bə nə mimbɔl mimbɔl",
+    "candidates": [
+      [
+        "bɔn ya abum bə nə mimbɔl mimbɔl",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 134,
+    "skeleton": "zǝə o adzo ya",
+    "candidates": [
+      [
+        "zǝə o adzo ya",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 135,
+    "skeleton": "a sǝ ali e yǝ fǝg a akǝ a adib bɔn kǝg nala",
+    "candidates": [
+      [
+        "a sǝ ali e yǝ fǝg a akǝ a adib bɔn kǝg nala",
+        -0.1823215567939546
+      ]
+    ]
+  },
+  {
+    "id": 136,
+    "skeleton": "otana babela a a akǝ babǝla vom mfǝ",
+    "candidates": [
+      [
+        "otana babela a a akǝ babǝla vom mfǝ",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 137,
+    "skeleton": "atud nnəm asə ya kuiki a nsəŋ",
+    "candidates": [
+      [
+        "atud nnəm asə ya kuiki a nsəŋ",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 138,
+    "skeleton": "okoba bətada asu yə na ba lədə anyaŋ daba asue e bod ba yəm kig bə kadəga kəle odzoe wa vie a man mə zen",
+    "candidates": [
+      [
+        "okoba bətada asu yə na ba lədə anyaŋ daba asue e bod ba yəm kig bə kadəga kəle odzoe wa vie a man mə zen",
+        -0.05129329438755058
+      ]
+    ]
+  },
+  {
+    "id": 139,
+    "skeleton": "və e dzam təgə ai e mod a sug ma nkom di",
+    "candidates": [
+      [
+        "və e dzam təgə ai e mod a sug ma nkom di",
+        -0.1603426500751794
+      ]
+    ]
+  },
+  {
+    "id": 140,
+    "skeleton": "etun nda dzam dzina yenə",
+    "candidates": [
+      [
+        "etun nda dzam dzina yenə",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 141,
+    "skeleton": "a bade ka we tsid fa a vaa kulu enam",
+    "candidates": [
+      [
+        "a bade ka we tsid fa a vaa kulu enam",
+        -0.5866245497219416
+      ]
+    ]
+  },
+  {
+    "id": 142,
+    "skeleton": "afan atii fəg ai mvɔi bod abui bile ya afan bi nə məbala bia sye fəg abui akɔn anə ekug esingan aboe adzab",
+    "candidates": [
+      [
+        "afan atii fəg ai mvɔi bod abui bile ya afan bi nə məbala bia sye fəg abui akɔn anə ekug esingan aboe adzab",
+        -0.44468582126144574
+      ]
+    ]
+  },
+  {
+    "id": 143,
+    "skeleton": "laŋa kan məlam wa yəm",
+    "candidates": [
+      [
+        "laŋa kan məlam wa yəm",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 144,
+    "skeleton": "zǝə a ngaasiŋ kulu",
+    "candidates": [
+      [
+        "zǝə a ngaasiŋ kulu",
+        -0.04762804898925459
+      ]
+    ]
+  },
+  {
+    "id": 145,
+    "skeleton": "kəlag hm a minlo mi ndoŋ",
+    "candidates": [
+      [
+        "kəlag hm a minlo mi ndoŋ",
+        -0.048790164169432056
+      ]
+    ]
+  },
+  {
+    "id": 146,
+    "skeleton": "e kesin nyi enə akia mfuban",
+    "candidates": [
+      [
+        "e kesin nyi enə akia mfuban",
+        -0.1823215567939546
+      ]
+    ]
+  },
+  {
+    "id": 147,
+    "skeleton": "akie za kia mbə dzam adi",
+    "candidates": [
+      [
+        "akie za kia mbə dzam adi",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 148,
+    "skeleton": "dzom lə akǝkǝ nlo mfag mbum a sə",
+    "candidates": [
+      [
+        "dzom lə akǝkǝ nlo mfag mbum a sə",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 149,
+    "skeleton": "dze bi ne dzam kɔb a angada",
+    "candidates": [
+      [
+        "dze bi ne dzam kɔb a angada",
+        -0.03922071315328127
+      ]
+    ]
+  },
+  {
+    "id": 150,
+    "skeleton": "ndɔ ndɔ bǝ akə bom a avu bo naa zǝə a wu fɔɔ a dzogo fɔɔ mbim",
+    "candidates": [
+      [
+        "ndɔ ndɔ bǝ akə bom a avu bo naa zǝə a wu fɔɔ a dzogo fɔɔ mbim",
+        -0.03278982282299084
+      ]
+    ]
+  },
+  {
+    "id": 151,
+    "skeleton": "mod osə anə mod evom sə akwi",
+    "candidates": [
+      [
+        "mod osə anə mod evom sə akwi",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 152,
+    "skeleton": "zǝə mǝ dzogo abe tsigi tsigi saŋa saŋa bəsə bəsə zaan avol avol kǝŋ kǝŋ kǝŋ kǝŋ",
+    "candidates": [
+      [
+        "zǝə mǝ dzogo abe tsigi tsigi saŋa saŋa bəsə bəsə zaan avol avol kǝŋ kǝŋ kǝŋ kǝŋ",
+        -0.2231435513142097
+      ]
+    ]
+  },
+  {
+    "id": 153,
+    "skeleton": "abog mfad məvom a ake sus a dzemə kam a fod fod fod a a azu kwi ntud asi a ntala mɔngɔ a dzogo",
+    "candidates": [
+      [
+        "abog mfad məvom a ake sus a dzemə kam a fod fod fod a a azu kwi ntud asi a ntala mɔngɔ a dzogo",
+        -0.8754687373538999
+      ]
+    ]
+  },
+  {
+    "id": 154,
+    "skeleton": "nlomodo a nəa mvoe nye naa ndɔ hm di mvoe e vəə fɔɔ hkobo mɔ naa yənə ngog e bəgə zəl",
+    "candidates": [
+      [
+        "nlomodo a nəa mvoe nye naa ndɔ hm di mvoe e vəə fɔɔ hkobo mɔ naa yənə ngog e bəgə zəl",
+        -0.22503537770293328
+      ]
+    ]
+  },
+  {
+    "id": 155,
+    "skeleton": "timigi bibug bi a fulansi",
+    "candidates": [
+      [
+        "timigi bibug bi a fulansi",
+        -0.03922071315328127
+      ]
+    ]
+  },
+  {
+    "id": 156,
+    "skeleton": "vǝ da mbol dzam te lǝ sǝ kig fɔɔ",
+    "candidates": [
+      [
+        "vǝ da mbol dzam te lǝ sǝ kig fɔɔ",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 157,
+    "skeleton": "o bɔ tǝ kodo o laŋanǝ o boo zulayan zulǝyan",
+    "candidates": [
+      [
+        "o bɔ tǝ kódó o laŋanǝ o boo zulayan zulǝyan",
+        -0.6931471805599453
+      ]
+    ]
+  },
+  {
+    "id": 158,
+    "skeleton": "kulu a nyugu anyu mfag asǝlǝg a ngakǝ sɔbɔ",
+    "candidates": [
+      [
+        "kulu a nyugu anyu mfag asǝlǝg a ngakǝ sɔbɔ",
+        -0.04762804898925459
+      ]
+    ]
+  },
+  {
+    "id": 159,
+    "skeleton": "wuda anə olam ya wa bi tsid a kiŋ",
+    "candidates": [
+      [
+        "wuda anə olam ya wa bi tsid a kiŋ",
+        -0.22154226994723586
+      ]
+    ]
+  },
+  {
+    "id": 160,
+    "skeleton": "mod nye naa dzalǝga ma nkwe",
+    "candidates": [
+      [
+        "mod nye naa dzalǝga ma nkwe",
+        -0.11702213364235481
+      ]
+    ]
+  },
+  {
+    "id": 161,
+    "skeleton": "loe daan hm di lǝ mana ya ma sole mǝkǝŋ",
+    "candidates": [
+      [
+        "loe daan hm di lǝ mana ya ma sole mǝkǝŋ",
+        -0.293874042699702
+      ]
+    ]
+  },
+  {
+    "id": 162,
+    "skeleton": "ndɔ nkɔg o azu bi kulu o tii nye",
+    "candidates": [
+      [
+        "ndɔ nkɔg o azu bi kulu o tii nye",
+        -0.12852145854310393
+      ]
+    ]
+  },
+  {
+    "id": 163,
+    "skeleton": "ɛtie ekag məlu eine eyɔŋ man fam akə yen bod bə ngal asu na bə lede amos nsili alug",
+    "candidates": [
+      [
+        "ɛtie ekag məlu eine eyɔŋ man fam akə yen bod bə ngal asu na bə lede amos nsili alug",
+        -0.18482468701207322
+      ]
+    ]
+  },
+  {
+    "id": 164,
+    "skeleton": "batsidi a ne ai nye ntumba a zud",
+    "candidates": [
+      [
+        "batsidi a ne ai nye ntumba a zud",
+        -0.041672696400568074
+      ]
+    ]
+  },
+  {
+    "id": 165,
+    "skeleton": "ndɔ məndim me ntsotsɔli a ngayalan nye naa tsaarr ra akaŋ dama a tii a nsəŋ a tii a falag",
+    "candidates": [
+      [
+        "ndɔ məndim me ntsotsɔli a ngayalan nye naa tsaarr ra akaŋ dama a tii a nsəŋ a tii a falag",
+        -0.07446251922355891
+      ]
+    ]
+  },
+  {
+    "id": 166,
+    "skeleton": "zǝə ma n nged nso fa",
+    "candidates": [
+      [
+        "zǝə ma n nged nso fa",
+        -0.04255961441879589
+      ]
+    ]
+  },
+  {
+    "id": 167,
+    "skeleton": "a nlodzobo a kələg yimbi ndɔ batsidi asǝ a azu kɔdan sɔŋ ebɛ bidinga kulu ban zǝə bə təlǝ a soŋ ayob va",
+    "candidates": [
+      [
+        "a nlodzobo a kələg yimbi ndɔ batsidi asǝ a azu kɔdan sɔŋ ebɛ bidinga kulu ban zǝə bə təlǝ a soŋ ayob va",
+        -0.6762367084116288
+      ]
+    ]
+  },
+  {
+    "id": 168,
+    "skeleton": "abog te deda mod mfe nyaa a ngabe fəg a afan te e mod nyo a ngəkə dzii məlam ban mɔngɔ",
+    "candidates": [
+      [
+        "abog te dedā mod mfe nyaa a ngabe fəg a afan te e mod nyo a ngəkə dzii məlam ban mɔngɔ",
+        -0.2231435513142097
+      ]
+    ]
+  },
+  {
+    "id": 169,
+    "skeleton": "mə anə mintag yi ayen wɔ",
+    "candidates": [
+      [
+        "mə anə mintag yi ayen wɔ",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 170,
+    "skeleton": "nao be ngatam voan hkobo a taŋ minkabǝga ane mitan be laŋan ayǝa edɔ",
+    "candidates": [
+      [
+        "nao be ngatam voan hkobo a taŋ minkabǝga ane mitan be laŋan ayǝa edɔ",
+        -1.2122716071406312
+      ]
+    ]
+  },
+  {
+    "id": 171,
+    "skeleton": "kulu nye naa a o akǝ kə za a ayi hm ma sug nkom vi",
+    "candidates": [
+      [
+        "kulu nye naa a o akǝ kə za a ayi hm ma sug nkom vi",
+        -0.16465018263160938
+      ]
+    ]
+  },
+  {
+    "id": 172,
+    "skeleton": "a ligi e mod mbɔg a ngaligi va və a vaŋa fɔɔ naa a abɔ dzam təgə ai ewonda",
+    "candidates": [
+      [
+        "a ligi e mod mbɔg a ngaligi va və a vaŋa fɔɔ naa a abɔ dzam təgə ai ewonda",
+        -0.4382549309311553
+      ]
+    ]
+  },
+  {
+    "id": 173,
+    "skeleton": "sɔndɔ a bəle məmos samgbal",
+    "candidates": [
+      [
+        "sɔndɔ a bəle məmos samgbal",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 174,
+    "skeleton": "manga adi ekɔn ai nfian ngɔn",
+    "candidates": [
+      [
+        "manga adi ekɔn ai nfian ngɔn",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 175,
+    "skeleton": "o badǝgǝ tele zulǝyan",
+    "candidates": [
+      [
+        "o badǝgǝ tele zulǝyan",
+        -0.3364722366212129
+      ]
+    ]
+  },
+  {
+    "id": 176,
+    "skeleton": "asǝlǝg kig naa",
+    "candidates": [
+      [
+        "asǝlǝg kig naa",
+        -0.03278982282299084
+      ]
+    ]
+  },
+  {
+    "id": 177,
+    "skeleton": "ndɔ bǝ azu yen naa si e ngaabo ya aled təgǝ fəg daŋ wum bidi asu mənda mǝ bod maban mǝsə",
+    "candidates": [
+      [
+        "ndɔ bǝ azu yen naa si e ngaabo ya aled təgǝ fəg daŋ wum bidi asu mə̀nda mǝ bod maban mǝsə",
+        -0.2559333741372005
+      ]
+    ]
+  },
+  {
+    "id": 178,
+    "skeleton": "man bəkon va nye təgə tye nyɔl a biege va enyum nwuwub",
+    "candidates": [
+      [
+        "man bəkon va nye təgə tye nyɔl a biege va enyum nwuwub",
+        -0.17520408902509071
+      ]
+    ]
+  },
+  {
+    "id": 179,
+    "skeleton": "alug etas a nə alug ya la bəbə məmvende ai nsanəŋa atas",
+    "candidates": [
+      [
+        "alug etas a nə alug ya la bəbə məmvende ai nsanəŋa atas",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 180,
+    "skeleton": "wa yəm na nana a nə ya",
+    "candidates": [
+      [
+        "wa yəm na nana a nə ya",
+        -0.05129329438755058
+      ]
+    ]
+  },
+  {
+    "id": 181,
+    "skeleton": "mǝ sǝ hm kig fǝg ai abǝgǝlǝ zɔg",
+    "candidates": [
+      [
+        "mǝ sǝ hm kig fǝg ai abǝgǝlǝ zɔg",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 182,
+    "skeleton": "kulu a ngaanɔŋ bɔn a fudigi a nkwe",
+    "candidates": [
+      [
+        "kulu a ngaanɔŋ bɔn a fudigi a nkwe",
+        -0.04762804898925459
+      ]
+    ]
+  },
+  {
+    "id": 183,
+    "skeleton": "eyǝ hm ziŋ zəǝ ai myɔŋ bəkabad e ngatadi amos te",
+    "candidates": [
+      [
+        "eyǝ hm ziŋ zəǝ ai myɔŋ bəkabad e ngatadi amos te",
+        -0.13353139262452263
+      ]
+    ]
+  },
+  {
+    "id": 184,
+    "skeleton": "a nnom kub a adzo dzam minziziŋ mie",
+    "candidates": [
+      [
+        "a nnom kub a adzo dzam minziziŋ mie",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 185,
+    "skeleton": "a ngaavubulu tsid ai nda esǝ",
+    "candidates": [
+      [
+        "a ngaavúbulu tsid ai nda esǝ",
+        -0.1823215567939546
+      ]
+    ]
+  },
+  {
+    "id": 186,
+    "skeleton": "ndo bəsǝ bəbɛ bə ngayelə eyɔŋ anə nyɔlɔ a kəlǝg suman a sɔŋ dzie asi",
+    "candidates": [
+      [
+        "ndo bəsǝ bəbɛ bə ngayelə eyɔŋ anə nyɔlɔ a kəlǝg suman a sɔŋ dzie asi",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 187,
+    "skeleton": "ye o bie man mɔn o nga tindi nkol a məbɛ",
+    "candidates": [
+      [
+        "ye o bie man mɔn o nga tindi nkol a məbɛ",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 188,
+    "skeleton": "minyu məsə ya wɔ mə səki ntye",
+    "candidates": [
+      [
+        "minyu məsə ya wɔ mə səki ntye",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 189,
+    "skeleton": "batsidi ase a suan ya a o nə vǝ o bomoŋ nkul kulu nye naa yǝ man tada zǝə nyaa a sɔ ya",
+    "candidates": [
+      [
+        "batsidi ase a suan ya a o nə vǝ o bomoŋ nkul kulu nye naa yǝ man tada zǝə nyaa a sɔ ya",
+        -0.8152377487727589
+      ]
+    ]
+  },
+  {
+    "id": 190,
+    "skeleton": "bidzɔ bi mɔ tə daŋ ekud bɔŋ",
+    "candidates": [
+      [
+        "bidzɔ bi mɔ tə daŋ ekud bɔŋ",
+        -0.03922071315328127
+      ]
+    ]
+  },
+  {
+    "id": 191,
+    "skeleton": "mbol mii andzi kig din yen anǝ mə abǝgǝlǝ zɔg a mvus dzam mu",
+    "candidates": [
+      [
+        "mbol mii andzi kig din yen anǝ mə abǝgǝlǝ zɔg a mvus dzam mu",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 192,
+    "skeleton": "onɔn o sɔ wa loŋ a ngbag dzal ngə o sə wa man kal o nə wa nyandomo",
+    "candidates": [
+      [
+        "onɔn o sɔ wa loŋ a ngbag dzal ngə o sə wa man kal o nə wa nyandomo",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 193,
+    "skeleton": "akol akui ya a mfənge",
+    "candidates": [
+      [
+        "akol akui ya a mfənge",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 194,
+    "skeleton": "anyu ya kɔbɔ mədzo nnəm okodo",
+    "candidates": [
+      [
+        "anyu ya kɔbɔ mədzo nnəm okodo",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 195,
+    "skeleton": "mod osə abələ nnam abiali",
+    "candidates": [
+      [
+        "mod osə abələ nnam abiali",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 196,
+    "skeleton": "mɔn mfǝ a dzolan",
+    "candidates": [
+      [
+        "mɔn mfǝ a dzolan",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 197,
+    "skeleton": "ndɔ a ngakǝ loŋ elum dzie a mgbig man mo zen",
+    "candidates": [
+      [
+        "ndɔ a ngakǝ loŋ elum dzie a mgbig man mo zen",
+        -0.6931471805599453
+      ]
+    ]
+  },
+  {
+    "id": 198,
+    "skeleton": "bǝvɔg nye naa a tadigi amos te ngaŋ dzie e ne ve awon və abed",
+    "candidates": [
+      [
+        "bǝvɔg nye naa a tadigi amos te ngaŋ dzie e ne ve awon və abed",
+        -0.20799391184808153
+      ]
+    ]
+  },
+  {
+    "id": 199,
+    "skeleton": "minlo bifia ya mia nambə minkana mi bəti",
+    "candidates": [
+      [
+        "minlo bifia ya mia nambə minkana mi bəti",
+        -0.048790164169432056
+      ]
+    ]
+  },
+  {
+    "id": 200,
+    "skeleton": "ve son e ngaakud foo abui abui",
+    "candidates": [
+      [
+        "ve sɔ́n e ngaakud foo abui abui",
+        -0.40546510810816444
+      ]
+    ]
+  },
+  {
+    "id": 201,
+    "skeleton": "kulu a su ekɔɛ nye naa",
+    "candidates": [
+      [
+        "kulu a su ekɔɛ nye naa",
+        -0.1220905682128135
+      ]
+    ]
+  },
+  {
+    "id": 202,
+    "skeleton": "nlɔb bəkada wa bɔban və yalu",
+    "candidates": [
+      [
+        "nlɔb bəkada wa bɔban və yalu",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 203,
+    "skeleton": "mfəfəg mod wa kə a oyoa dis da",
+    "candidates": [
+      [
+        "mfəfəg mod wa kə a oyoa dis da",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 204,
+    "skeleton": "aməmama bibələ ekodog e nə evom ya mod asye ya abui biyɔŋ",
+    "candidates": [
+      [
+        "aməmama bibələ ekodog e nə evom ya mod asye ya abui biyɔŋ",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 205,
+    "skeleton": "kulu a akad naa a asɔ a bǝkon ndɔ bə kə nye və mǝkyǝbe we e dzam",
+    "candidates": [
+      [
+        "kulu a akad naa a asɔ a bǝkon ndɔ bə kə nye və mǝkyǝbe we e dzam",
+        -0.47876551215154595
+      ]
+    ]
+  },
+  {
+    "id": 206,
+    "skeleton": "nwumub o nə wa a nda e nyɔ mɔn a bəgə asig kuligi nye ngə o ayi kig bita a dzal do",
+    "candidates": [
+      [
+        "nwumub o nə wa a nda e nyɔ mɔn a bəgə asig kuligi nye ngə o ayi kig bita a dzal do",
+        -0.041672696400568074
+      ]
+    ]
+  },
+  {
+    "id": 207,
+    "skeleton": "ndɔ hm fɔɔ kulu a ngakǝ timbi a olam zǝǝ",
+    "candidates": [
+      [
+        "ndɔ hm fɔɔ kulu a ngakǝ timbi a olam zǝǝ",
+        -0.04762804898925459
+      ]
+    ]
+  },
+  {
+    "id": 208,
+    "skeleton": "nsili alug o nə eyɔŋ nda bod man fam ya tie na ya kə toban ai ndabod man mininga asu ye na bə kuli ediŋ dzaba a ngəŋ",
+    "candidates": [
+      [
+        "nsili alug o nə eyɔŋ nda bod man fam ya tie na ya kə tóbán ai ndabod man mininga asu ye na bə kuli ediŋ dzaba a ngəŋ",
+        -1.7120245012092012
+      ]
+    ]
+  },
+  {
+    "id": 209,
+    "skeleton": "edigi nsan enə eyɔŋ ba fudi afan ndoan bə nga zu yab e tsid ya tub ndoan ai mvu",
+    "candidates": [
+      [
+        "edigi nsan enə eyɔŋ ba fudi afan ndoan bə nga zu yab e tsid ya tub ndoan ai mvu",
+        -0.8754687373538999
+      ]
+    ]
+  },
+  {
+    "id": 210,
+    "skeleton": "eyɔŋ tə ndə hm nkɔkɔŋ o nə dzam tadi na o abɔ mvoa amu ngul azombo nyɔl",
+    "candidates": [
+      [
+        "eyɔŋ tə ndə hm nkɔkɔŋ o nə dzam tadi na o abɔ mvoa amu ngul azombo nyɔl",
+        -0.5902897951202377
+      ]
+    ]
+  },
+  {
+    "id": 211,
+    "skeleton": "təgə mayi və nə ma nyu mədim",
+    "candidates": [
+      [
+        "təgə mayi və nə ma nyu mədim",
+        -0.04255961441879589
+      ]
+    ]
+  },
+  {
+    "id": 212,
+    "skeleton": "ndɔ nyia mvu a azu yem naa zǝǝ ndzo e akad nye di bɔn",
+    "candidates": [
+      [
+        "ndɔ nyia mvu a azu yem naa zǝǝ ndzo e akad nye di bɔn",
+        -0.19224555487994244
+      ]
+    ]
+  },
+  {
+    "id": 213,
+    "skeleton": "nyia mvu a ndzi kig tǝdǝ yǝm e dzam di",
+    "candidates": [
+      [
+        "nyia mvu a ndzi kig tǝdǝ yǝm e dzam di",
+        -0.11778303565638351
+      ]
+    ]
+  },
+  {
+    "id": 214,
+    "skeleton": "tə o abam mə nə abɔd və da mə nə abui",
+    "candidates": [
+      [
+        "tə o abam mə nə abɔd və da mə nə abui",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 215,
+    "skeleton": "man bəti abələ biyəm a dzal",
+    "candidates": [
+      [
+        "man bəti abələ biyəm a dzal",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 216,
+    "skeleton": "zoe a dugan yoge ai kǝg a mɔ a bee",
+    "candidates": [
+      [
+        "zoe a dugan yoge ai kǝg a mɔ a bee",
+        -0.2231435513142097
+      ]
+    ]
+  },
+  {
+    "id": 217,
+    "skeleton": "tsid esǝ ane nyili e kǝ sɔ e ngaa sili fwe ya bod boe e fwe ya abə zəə tǝgǝ wog bɔ ai kulu naa ndɔ zǝə a abɔ",
+    "candidates": [
+      [
+        "tsid esǝ ane nyili e kǝ sɔ e ngaa sili fwe ya bod boe e fwe ya abə zəə tǝgǝ wog bɔ ai kulu naa ndɔ zǝə a abɔ",
+        -0.26273942860620003
+      ]
+    ]
+  },
+  {
+    "id": 218,
+    "skeleton": "ndɔ a ngadzem esani sie tigedan",
+    "candidates": [
+      [
+        "ndɔ a ngadzem esani sie tigedan",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 219,
+    "skeleton": "mod abələ ki ngul ya fadi eza akum",
+    "candidates": [
+      [
+        "mod abələ ki ngul ya fadi eza akum",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 220,
+    "skeleton": "bii ayi yanga naa nlodzobo a tamǝ ka yimbi",
+    "candidates": [
+      [
+        "bii ayi yanga naa nlodzobo a tamǝ ka yimbi",
+        -0.4382549309311553
+      ]
+    ]
+  },
+  {
+    "id": 221,
+    "skeleton": "ba fufudi mɔ məbɛ a mbog",
+    "candidates": [
+      [
+        "ba fufudi mɔ məbɛ a mbog",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 222,
+    "skeleton": "fəg e dzeŋa mlomodo a ayem naa a abɔ ya",
+    "candidates": [
+      [
+        "fəg e dzeŋa mlomodo a ayem naa a abɔ ya",
+        -0.03278982282299084
+      ]
+    ]
+  },
+  {
+    "id": 223,
+    "skeleton": "kulu nye naa a teen",
+    "candidates": [
+      [
+        "kulu nye naa a teen",
+        -0.1220905682128135
+      ]
+    ]
+  },
+  {
+    "id": 224,
+    "skeleton": "amos angada akad togan kan kan bod",
+    "candidates": [
+      [
+        "amos angada akad togan kan kan bod",
+        -0.13353139262452263
+      ]
+    ]
+  },
+  {
+    "id": 225,
+    "skeleton": "o badǝge tele zulǝyaŋ",
+    "candidates": [
+      [
+        "o badǝge tele zulǝyaŋ",
+        -0.3364722366212129
+      ]
+    ]
+  },
+  {
+    "id": 226,
+    "skeleton": "laŋa e kan minlɔb man bəti a yəm",
+    "candidates": [
+      [
+        "laŋa e kan minlɔb man bəti a yəm",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 227,
+    "skeleton": "woe ai minson bibɛ",
+    "candidates": [
+      [
+        "woe ai minson bibɛ",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 228,
+    "skeleton": "eyon bii ayi ke kwi a ete ngə o dzo naa yənə ngɔg e bəgə zəl",
+    "candidates": [
+      [
+        "eyon bii ayi ke kwi a ete ngə o dzo naa yənə ngɔg e bəgə zəl",
+        -1.0260415958332743
+      ]
+    ]
+  },
+  {
+    "id": 229,
+    "skeleton": "ma yəm kig edzom mia dzədzəŋ",
+    "candidates": [
+      [
+        "ma yəm kig edzom mia dzədzəŋ",
+        -0.04255961441879589
+      ]
+    ]
+  },
+  {
+    "id": 230,
+    "skeleton": "və a vas a ki abom dzam dəda anə e mod osu",
+    "candidates": [
+      [
+        "və a vas a ki abom dzam dəda anə e mod osu",
+        -0.40546510810816444
+      ]
+    ]
+  },
+  {
+    "id": 231,
+    "skeleton": "o badǝgǝ tele zulǝyan mǝ lum wa ekuda zuleyan",
+    "candidates": [
+      [
+        "o badǝgǝ tele zulǝyan mǝ lum wa ekuda zuleyan",
+        -0.3364722366212129
+      ]
+    ]
+  },
+  {
+    "id": 232,
+    "skeleton": "soad dzoe e enə abim abəŋ te",
+    "candidates": [
+      [
+        "soad dzoe e enə abim abəŋ te",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 233,
+    "skeleton": "atili dzi a bələ kan kiŋ dzam",
+    "candidates": [
+      [
+        "atili dzi a bələ kan kiŋ dzam",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 234,
+    "skeleton": "nkɔg wɔ naa dze o abɔ va",
+    "candidates": [
+      [
+        "nkɔg wɔ naa dze o abɔ va",
+        -0.03278982282299084
+      ]
+    ]
+  },
+  {
+    "id": 235,
+    "skeleton": "batsidi nya a ne vǝ n kǝan",
+    "candidates": [
+      [
+        "batsidi nya a ne vǝ n kǝan",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 236,
+    "skeleton": "ndɔ bǝ ngabɔ nala biyon anǝ bila binyii",
+    "candidates": [
+      [
+        "ndɔ bǝ ngabɔ nala biyon anǝ bila binyii",
+        -0.1823215567939546
+      ]
+    ]
+  },
+  {
+    "id": 237,
+    "skeleton": "ndɔ kulu a anyoan a dzǝgə bod nkobɔ nye naa batsidi a tii a tii vogolanə ma a a",
+    "candidates": [
+      [
+        "ndɔ kulu a anyoan a dzǝgə bod nkobɔ nye naa batsidi a tii a tii vogolanə ma a a",
+        -0.16465018263160938
+      ]
+    ]
+  },
+  {
+    "id": 238,
+    "skeleton": "ai zum amos ndɔ mɔngɔ a aku mvug təga fəg naa a dzo man ebug nkɔbɔ ziŋ mbəŋ",
+    "candidates": [
+      [
+        "ai zum amos ndɔ mɔngɔ a aku mvug təga fəg naa a dzo man ebug nkɔbɔ ziŋ mbəŋ",
+        -0.5717863235556779
+      ]
+    ]
+  },
+  {
+    "id": 239,
+    "skeleton": "tətə wa saŋan aaa mod nyi",
+    "candidates": [
+      [
+        "tətə wa saŋan aaa mod nyi",
+        -0.1823215567939546
+      ]
+    ]
+  },
+  {
+    "id": 240,
+    "skeleton": "ma sug a ngɔ dzam yi onə mvɔi",
+    "candidates": [
+      [
+        "ma sug a ngɔ dzam yi onə mvɔi",
+        -0.44802472252696035
+      ]
+    ]
+  },
+  {
+    "id": 241,
+    "skeleton": "mə lum wa ekuda zulǝyan",
+    "candidates": [
+      [
+        "mə lum wa ekuda zulǝyan",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 242,
+    "skeleton": "ba vuvundu ayoŋ eza tok",
+    "candidates": [
+      [
+        "ba vuvundu ayoŋ eza tok",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 243,
+    "skeleton": "ndɔ kulu a ngake bǝgǝ mǝbɛ mǝ tsid mǝsǝ a ngaligi ai mɔ nkwe tǝgǝ dzye",
+    "candidates": [
+      [
+        "ndɔ kulu a ngake bǝgǝ mǝbɛ mǝ tsid mǝsǝ a ngaligi ai mɔ nkwe tǝgǝ dzyē",
+        -0.9230967863431545
+      ]
+    ]
+  },
+  {
+    "id": 244,
+    "skeleton": "vǝ kulu a yalan naa mǝ akə kig a awu",
+    "candidates": [
+      [
+        "vǝ kulu a yalan naa mǝ akə kig a awu",
+        -0.2345685516395038
+      ]
+    ]
+  },
+  {
+    "id": 245,
+    "skeleton": "me ayi wa we awu a na te ai bidzo",
+    "candidates": [
+      [
+        "me ayi wa we awu a na te ai bidzo",
+        -0.5621189181535414
+      ]
+    ]
+  },
+  {
+    "id": 246,
+    "skeleton": "nsom məlam o nə bisye bifəg ya man bəti a kad bɔ asu na abitsid",
+    "candidates": [
+      [
+        "nsom məlam o nə bisye bifəg ya man bəti a kad bɔ asu na abitsid",
+        -0.05129329438755058
+      ]
+    ]
+  },
+  {
+    "id": 247,
+    "skeleton": "minkana mia lədə bia enyiŋ bod bə nga nyiŋ",
+    "candidates": [
+      [
+        "minkana mia lədə bia enyiŋ bod bə nga nyiŋ",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 248,
+    "skeleton": "ndɔ a abed a nkul a ngaaloŋ batsidi bəsǝ bəsǝ bəsǝ bəsǝ bəsǝ zaan avol avol batsidi asə avol avol",
+    "candidates": [
+      [
+        "ndɔ a abed a nkul a ngaaloŋ batsidi bəsǝ bəsǝ bəsǝ bəsǝ bəsǝ zaan avol avol batsidi asə avol avol",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 249,
+    "skeleton": "mvende yʼakala fə bod bəsə akya dəda",
+    "candidates": [
+      [
+        "mvende yʼakala fə bod bəsə akya dəda",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 250,
+    "skeleton": "tətə wa vuan loe dɔbədɔ",
+    "candidates": [
+      [
+        "tətə wa vuan loe dɔbədɔ",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 251,
+    "skeleton": "bimvum bi avɔŋ bi ngavus bi ngawu bi ngadzɛ mimbaŋ və bi baala bə ndaləga baba kon angəngab nyɔl abam bɛ",
+    "candidates": [
+      [
+        "bimvum bi avɔŋ bi ngavus bi ngawu bi ngadzɛ mimbaŋ və bi baala bə ndaləga baba kon angəngab nyɔl abam bɛ",
+        -0.32963495839092893
+      ]
+    ]
+  },
+  {
+    "id": 252,
+    "skeleton": "məlam məben a ngabə lamaŋ olam woe təgə fəg bi tsid tɔ dzia",
+    "candidates": [
+      [
+        "məlam məben a ngabə lamaŋ olam woe təgə fəg bi tsid tɔ dzia",
+        -0.22154226994723586
+      ]
+    ]
+  },
+  {
+    "id": 253,
+    "skeleton": "akə fɔɔ o akə dili o kə tele mvie mbɔn a ndoan o ke kele ngoan a mvie a yob o lig mɔngɔ etam a nda",
+    "candidates": [
+      [
+        "akə fɔɔ o akə dili o kə tele mvie mbɔn a ndoan o ke kele ngoan a mvie a yob o lig mɔngɔ etam a nda",
+        -1.3173014896329391
+      ]
+    ]
+  },
+  {
+    "id": 254,
+    "skeleton": "e dzam asǝ lə ngaso a mvus mina mii nə ai dɔ",
+    "candidates": [
+      [
+        "e dzam asǝ lə ngasō a mvus mina mii nə ai dɔ",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 255,
+    "skeleton": "awulu ai bɔngɔ anga sɔ mimbean mimbean",
+    "candidates": [
+      [
+        "awulu ai bɔngɔ anga sɔ mimbean mimbean",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 256,
+    "skeleton": "abog a ngakǝ kwi a sɔŋ zǝə a və kiŋ a ngayia nye naa",
+    "candidates": [
+      [
+        "abog a ngakǝ kwi a sɔŋ zǝə a və kiŋ a ngayia nye naa",
+        -0.2567840760175135
+      ]
+    ]
+  },
+  {
+    "id": 257,
+    "skeleton": "bi nga kə osu ai nlɔb mbəm",
+    "candidates": [
+      [
+        "bi nga kə osu ai nlɔb mbəm",
+        -0.03922071315328127
+      ]
+    ]
+  },
+  {
+    "id": 258,
+    "skeleton": "mod abələ ngul ya tobɔ vom ayi",
+    "candidates": [
+      [
+        "mod abələ ngul ya tobɔ vom ayi",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 259,
+    "skeleton": "akǝ kɔb naa zǝǝ a seŋe bɔn tsid a dzom",
+    "candidates": [
+      [
+        "akǝ kɔb naa zǝǝ a seŋe bɔn tsid a dzom",
+        -0.21511137961694543
+      ]
+    ]
+  },
+  {
+    "id": 260,
+    "skeleton": "ndɔ kulu a ngasam wɔ a yob nə a ayan ai batsidi nye ai zǝə naa mbembe dulu a man tad",
+    "candidates": [
+      [
+        "ndɔ kulu a ngasam wɔ a yob nə a ayan ai batsidi nye ai zǝə naa mbembe dulu a man tad",
+        -0.1220905682128135
+      ]
+    ]
+  },
+  {
+    "id": 261,
+    "skeleton": "a a adzo naa a alab məndim kiŋ e ngaasɔ a mǝndim a etede naa",
+    "candidates": [
+      [
+        "a a adzo naa a alab məndim kiŋ e ngaasɔ a mǝndim a etede naa",
+        -0.06557964564598168
+      ]
+    ]
+  },
+  {
+    "id": 262,
+    "skeleton": "ban bəkɔs bakad kə ba wulu sɛntome ai oswe osə anə bə mvaa biwoŋ",
+    "candidates": [
+      [
+        "ban bəkɔs bakad kə ba wulu sɛntome ai oswe osə anə bə mvaa biwoŋ",
+        -0.2231435513142097
+      ]
+    ]
+  },
+  {
+    "id": 263,
+    "skeleton": "batsidi a viimɔ a a abole a ligi kabad ai mintomba mi tuugi",
+    "candidates": [
+      [
+        "batsidi a viimɔ a a abole a ligi kabad ai mintomba mi tuugi",
+        -0.4542552722775965
+      ]
+    ]
+  },
+  {
+    "id": 264,
+    "skeleton": "mə fulu mam ma yian a bod ete",
+    "candidates": [
+      [
+        "mə fulu mam ma yian a bod ete",
+        -0.44802472252696035
+      ]
+    ]
+  },
+  {
+    "id": 265,
+    "skeleton": "asǝlǝg dɔ naa la ayi bibag ai fa",
+    "candidates": [
+      [
+        "asǝlǝg dɔ naa la ayi bibag ai fa",
+        -0.03278982282299084
+      ]
+    ]
+  },
+  {
+    "id": 266,
+    "skeleton": "bə soe a kpəm bətele a ndoan bə nga yanga na e man be",
+    "candidates": [
+      [
+        "bə soe a kpəm bətele a ndoan bə nga yanga na e man be",
+        -0.6574290979578662
+      ]
+    ]
+  },
+  {
+    "id": 267,
+    "skeleton": "zǝa nye naa mǝ adzo naa bii nɔŋ benana bii kǝ w a afan bii di bii nyinŋ",
+    "candidates": [
+      [
+        "zǝa nye naa mǝ adzo naa bii nɔŋ benana bii kǝ w a afan bii di bii nyinŋ",
+        -0.22503537770293325
+      ]
+    ]
+  },
+  {
+    "id": 268,
+    "skeleton": "səsala ngə e mod yʼakodo abələ mədzo ai nnam woe ngə ki na akodo mvende",
+    "candidates": [
+      [
+        "səsala ngə e mod yʼakodo abələ mədzo ai nnam woe ngə ki na akodo mvende",
+        -0.05129329438755058
+      ]
+    ]
+  },
+  {
+    "id": 269,
+    "skeleton": "a kǝǝ kwi a nda zǝǝ ndɔ a anyian a biliŋ",
+    "candidates": [
+      [
+        "a kǝǝ kwi a nda zǝǝ ndɔ a anyian a biliŋ",
+        -0.1823215567939546
+      ]
+    ]
+  },
+  {
+    "id": 270,
+    "skeleton": "eyɔŋ e be ya bə nga səŋ e bod ba di",
+    "candidates": [
+      [
+        "eyɔŋ e be ya bə nga səŋ e bod ba di",
+        -0.7239188392266991
+      ]
+    ]
+  },
+  {
+    "id": 271,
+    "skeleton": "eyɔŋ tə angəngab nyɔl mod a nə dzam alumɛn ai angəgəma atɔm",
+    "candidates": [
+      [
+        "eyɔŋ tə angəngab nyɔl mod a nə dzam alumɛn ai angəgəma atɔm",
+        -0.13353139262452263
+      ]
+    ]
+  },
+  {
+    "id": 272,
+    "skeleton": "ntugəlɛn o ngənə təg kulɛn fol",
+    "candidates": [
+      [
+        "ntugəlɛn o ngənə təg kulɛn fol",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 273,
+    "skeleton": "kulu a ngaandǝŋ hm a olam va",
+    "candidates": [
+      [
+        "kulu a ngaandǝŋ hm a olam va",
+        -0.04762804898925459
+      ]
+    ]
+  },
+  {
+    "id": 274,
+    "skeleton": "e bi kig bə tə nɔŋ ngə a məbad ngə a mintugəlɛn mi mvim bi ayiɛnə e vom bə atsog",
+    "candidates": [
+      [
+        "e bi kig bə tə nɔŋ ngə a məbad ngə a mintugəlɛn mi mvim bi ayiɛnə e vom bə atsog",
+        -0.532696698584159
+      ]
+    ]
+  },
+  {
+    "id": 275,
+    "skeleton": "abog amos o akə fɔɔ kwi a ntoban vali ndɔ a nganyian a mbil kosi a ngafag nye mfəg woe a etul ntig fa a wɔ",
+    "candidates": [
+      [
+        "abog amos o akə fɔɔ kwi a ntoban vali ndɔ a nganyian a mbil kosi a ngafag nye mfəg woe a etul ntig fa a wɔ",
+        -0.3575256458190453
+      ]
+    ]
+  },
+  {
+    "id": 276,
+    "skeleton": "mayəgə nkɔbɔ asu yi nə mə volo yen bisye",
+    "candidates": [
+      [
+        "mayəgə nkɔbɔ asu yi nə mə volo yen bisye",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 277,
+    "skeleton": "nson o lada ai dzɔ o nə aye yə a bili",
+    "candidates": [
+      [
+        "nson o lada ai dzɔ o nə aye yə a bili",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 278,
+    "skeleton": "e ban bisədəga bə tə vaa ai fim bi sə kig ai nfi asu minfas mi dɔbədɔ",
+    "candidates": [
+      [
+        "e ban bisədəga bə tə vaa ai fim bi sə kig ai nfi asu minfas mi dɔbədɔ",
+        -0.311154428636923
+      ]
+    ]
+  },
+  {
+    "id": 279,
+    "skeleton": "a ngaatolɛn hə a miamlɛn nsul o afəm avɔŋ o tɔ fə dzam a we angəngab nyɔl nyɔl e ngaweme",
+    "candidates": [
+      [
+        "a ngaatolɛn hə a miamlɛn nsul o afəm avɔŋ o tɔ fə dzam a we angəngab nyɔl nyɔl e ngaweme",
+        -0.6237377291877777
+      ]
+    ]
+  },
+  {
+    "id": 280,
+    "skeleton": "kulu a kadag e zen ba akii tɔ ana bə tie bə kə",
+    "candidates": [
+      [
+        "kulu a kadag e zen ba akii tɔ ana bə tie bə kə",
+        -0.04762804898925459
+      ]
+    ]
+  },
+  {
+    "id": 281,
+    "skeleton": "ngal mvu a ngaakad lig bɔn etam abog a akǝ a adzǝn bidi",
+    "candidates": [
+      [
+        "ngal mvu a ngaakad lig bɔn etam abog a akǝ a adzǝn bidi",
+        -0.5108256237659906
+      ]
+    ]
+  },
+  {
+    "id": 282,
+    "skeleton": "ngaɲ dzam e vali evǝvali nen eki mod te woe",
+    "candidates": [
+      [
+        "ngaɲ dzam e vali evǝvali nen eki mod te woe",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 283,
+    "skeleton": "a ngaakəd keŋ e bɔn ba ntwi səsala və mɔn mvua a diŋiŋ kad lig mɔn mvua asig a nlo ayob",
+    "candidates": [
+      [
+        "a ngaakəd keŋ e bɔn ba ntwi səsala və mɔn mvua a diŋiŋ kad lig mɔn mvua asig a nlo ayob",
+        -0.2876820724517809
+      ]
+    ]
+  },
+  {
+    "id": 284,
+    "skeleton": "kulu nye ai zǝə naa a nǝ hm mbeŋ naa bii bəse bii suman a soŋ",
+    "candidates": [
+      [
+        "kulu nye ai zǝə naa a nǝ hm mbeŋ naa bii bəse bii suman a soŋ",
+        -0.15488039103580434
+      ]
+    ]
+  },
+  {
+    "id": 285,
+    "skeleton": "mina hm mii ayi bisie avol",
+    "candidates": [
+      [
+        "mina hm mii ayi bisie avol",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 286,
+    "skeleton": "ndɔ a akə kii ai nye mfag ele dzi e ngabe",
+    "candidates": [
+      [
+        "ndɔ a akə kii ai nye mfag ele dzi e ngabe",
+        -0.44713780450873253
+      ]
+    ]
+  },
+  {
+    "id": 287,
+    "skeleton": "atondo bye akogo meson",
+    "candidates": [
+      [
+        "atondo bye akogo meson",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 288,
+    "skeleton": "a a akǝ kwi a kabad ai mintomba mi ngabǝ a ngaayen mi foogo menyu a bogos bogos bogos anǝ e bod bə anyali dzom",
+    "candidates": [
+      [
+        "a a akǝ kwi a kabad ai mintomba mi ngabǝ a ngaayen mi foogo menyu a bogos bogos bogos anǝ e bod bə anyali dzom",
+        -0.2799018851328187
+      ]
+    ]
+  },
+  {
+    "id": 289,
+    "skeleton": "kad tə ma vom nda məbala e nə",
+    "candidates": [
+      [
+        "kad tə ma vom nda məbala e nə",
+        -0.04255961441879589
+      ]
+    ]
+  },
+  {
+    "id": 290,
+    "skeleton": "man bəti ayəm fəg bɔ nsom ai mvu ba loe wo na edigi nsan",
+    "candidates": [
+      [
+        "man bəti ayəm fəg bɔ nsom ai mvu ba loe wo na edigi nsan",
+        -0.05129329438755058
+      ]
+    ]
+  },
+  {
+    "id": 291,
+    "skeleton": "ndɔ ban mvoe bə akə kwi a ele asi",
+    "candidates": [
+      [
+        "ndɔ ban mvoe bə akə kwi a ele asi",
+        -0.8109302162163288
+      ]
+    ]
+  },
+  {
+    "id": 292,
+    "skeleton": "afan a nə fyɛ ya ebələ bile ai bilɔg",
+    "candidates": [
+      [
+        "afan a nə fyɛ ya ebələ bile ai bilɔg",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 293,
+    "skeleton": "mǝ volo wa lwi bibag o ayi ai fa",
+    "candidates": [
+      [
+        "mǝ volo wa lwi bibag o ayi ai fa",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 294,
+    "skeleton": "mod osə abələ ngul yʼadzəŋ na utəbə mvɔa atoŋ emien ai ndabod dzie",
+    "candidates": [
+      [
+        "mod osə abələ ngul yʼadzəŋ na utəbə mvɔa atoŋ emien ai ndabod dzie",
+        -0.05129329438755058
+      ]
+    ]
+  },
+  {
+    "id": 295,
+    "skeleton": "ndom dzaŋ ene ve a man nna",
+    "candidates": [
+      [
+        "ndom dzaŋ ene ve a man nna",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 296,
+    "skeleton": "ndo hm zǝe a abwi fǝg nye ai bemvoe ai ayom die naa mǝ avenge awu mii bom esani",
+    "candidates": [
+      [
+        "ndo hm zǝe a abwi fǝg nye ai bemvoe ai ayom die naa mǝ avenge awu mii bom esani",
+        -0.22861319905081728
+      ]
+    ]
+  },
+  {
+    "id": 297,
+    "skeleton": "nye naa ee ndzug o nǝman ma mǝtsɔ mə sɔ mə nǝ ma eki nyiabibode a nǝ ma abum a nda ali abe",
+    "candidates": [
+      [
+        "nye naa ee ndzug o nǝman ma mǝtsɔ mə sɔ mə nǝ ma eki nyiabibode a nǝ ma abum a nda ali abe",
+        -0.4252849137941563
+      ]
+    ]
+  },
+  {
+    "id": 298,
+    "skeleton": "bitud bi nə e mvim yə a ekob e tɔ təgɛ atɛ",
+    "candidates": [
+      [
+        "bitud bi nə e mvim yə a ekob e tɔ təgɛ atɛ",
+        -0.44468582126144574
+      ]
+    ]
+  },
+  {
+    "id": 299,
+    "skeleton": "ban bininga bakad kə ai mbonde mininga nyia asu na bə yəgə e kan basene afub e kan basen mimboŋ ai e kan babɛ owondo",
+    "candidates": [
+      [
+        "ban bininga bakad kə ai mbonde mininga nyia asu na bə yəgə e kan basene afub e kan basen mimboŋ ai e kan babɛ owondo",
+        -0.2744368457017603
+      ]
+    ]
+  },
+  {
+    "id": 300,
+    "skeleton": "a nɔŋɔ ngal a woa a nkwe",
+    "candidates": [
+      [
+        "a nɔŋɔ ngal a woa a nkwe",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 301,
+    "skeleton": "zǝǝ a bǝbǝ mfag kulu a ngabǝ",
+    "candidates": [
+      [
+        "zǝǝ a bǝbǝ mfag kulu a ngabǝ",
+        -0.04762804898925459
+      ]
+    ]
+  },
+  {
+    "id": 302,
+    "skeleton": "kulu a mana di",
+    "candidates": [
+      [
+        "kulu a mana di",
+        -0.29894247727016077
+      ]
+    ]
+  },
+  {
+    "id": 303,
+    "skeleton": "ndɔ a azu fas okɔn",
+    "candidates": [
+      [
+        "ndɔ a azu fas okɔn",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 304,
+    "skeleton": "ndɔ nnom kub a kǝ sɔ mis mǝ kǝǝ nye a",
+    "candidates": [
+      [
+        "ndɔ nnom kub a kǝ sɔ mis mǝ kǝǝ nye a",
+        -0.041672696400568074
+      ]
+    ]
+  },
+  {
+    "id": 305,
+    "skeleton": "ndɔ bəbonde bə ngadugan bə kə bɔ anə məndim mə ntsotsɔli a ngabende bɔ",
+    "candidates": [
+      [
+        "ndɔ bəbonde bə ngadugan bə kə bɔ anə məndim mə ntsotsɔli a ngabende bɔ",
+        0.0
+      ]
+    ]
+  },
+  {
+    "id": 306,
+    "skeleton": "fam ai minga bəbələ ngul ya tindi mətin malug",
+    "candidates": [
+      [
+        "fam ai minga bəbələ ngul ya tindi mətin malug",
+        0.0
+      ]
+    ]
+  }
+]

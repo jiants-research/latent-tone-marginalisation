@@ -1,0 +1,28 @@
+%\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  node distance=7mm,
+  box/.style={draw, rounded corners, align=left, inner sep=6pt},
+  arrow/.style={-Latex, line width=0.6pt}
+]
+\node[box] (all) {\textbf{All errors}};
+
+\node[box, below=of all] (seg) {\textbf{Segmental errors}\\(base-letter substitutions)};
+\node[box, below=of seg] (dia) {\textbf{Diacritic-only errors}\\(same skeleton, wrong diacritics)};
+\node[box, below=of dia] (str) {\textbf{Structural errors}\\(insertions, deletions, repetitions, collapses)};
+
+\draw[arrow] (all) -- (seg);
+\draw[arrow] (all) -- (dia);
+\draw[arrow] (all) -- (str);
+
+\node[align=left, right=14mm of dia, text width=0.48\linewidth] (note) {\small
+\textbf{Observed pattern:}\\
+Char-map $\rightarrow$ mostly diacritic-only errors\\
+Neural $\rightarrow$ fewer diacritic-only errors + occasional structural errors\\
+CHD $\rightarrow$ keeps neural diacritic gains while suppressing structural errors
+};
+
+\end{tikzpicture}
+%\caption{Error regimes in diacritic restoration. Separating error types clarifies why exact match, CER, and near-miss rates can disagree.}
+%\label{fig:error_regimes}
+%\end{figure}

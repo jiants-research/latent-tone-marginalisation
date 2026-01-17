@@ -1,0 +1,27 @@
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  node distance=10mm and 14mm,
+  box/.style={draw, rounded corners, align=center, inner sep=6pt},
+  arrow/.style={-Latex, line width=0.6pt},
+  small/.style={draw, rounded corners, align=center, inner sep=5pt, fill=black!6}
+]
+\node[box] (audio) {Audio\\$\mathbf{x}$};
+\node[box, right=of audio] (enc) {Streaming\\Encoder};
+\node[box, right=of enc] (dec) {Streaming\\Decoder};
+\node[small, below=of dec] (norm) {Orthography normalization\\(CHD / diacritics)};
+\node[box, right=of dec] (text) {Transcript\\$\hat{\mathbf{y}}$};
+
+\draw[arrow] (audio) -- (enc);
+\draw[arrow] (enc) -- (dec);
+\draw[arrow] (dec) -- (text);
+\draw[arrow] (dec) -- (norm);
+\draw[arrow] (norm) -| (text);
+
+\node[align=left, below=10mm of enc, text width=0.9\linewidth] (note) {\small
+Normalization can be applied at output post-processing or as a constrained decoding layer when tone/diacritics are weakly supervised.
+};
+\end{tikzpicture}
+\caption{Conceptual placement of diacritic/tone normalization in a streaming ASR pipeline.}
+\label{fig:streaming_placement}
+\end{figure}

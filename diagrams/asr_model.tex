@@ -1,0 +1,135 @@
+\begin{figure}[htbp]
+    \centering
+    % Resizebox ensures the diagram fits the text width perfectly
+    \resizebox{1.0\textwidth}{!}{%
+    \begin{tikzpicture}[
+        font=\sffamily,
+        >=LaTeX,
+        node distance=0.8cm,
+        % Styles
+        box/.style={
+            draw=black!60,
+            thick,
+            rounded corners=2pt,
+            fill=white,
+            align=center,
+            minimum height=0.8cm,
+            minimum width=2.5cm,
+            text=darktext,
+            font=\footnotesize
+        },
+        conformer/.style={
+            box,
+            fill=myorange,
+            minimum width=3.5cm
+        },
+        arrow/.style={->, thick, color=black!70}
+    ]
+
+        % ==========================
+        % 1. LEFT: High Level Pipeline
+        % ==========================
+    
+        % Input
+        \node[box, fill=mygray] (audio) {Input Audio \\ \scriptsize (16kHz)};
+        
+        % Frontend
+        \node[box, fill=myblue, above=0.6cm of audio] (frontend) {Log-mel Frontend};
+        \node[right=0.1cm of frontend, font=\scriptsize, color=gray] {80 bins, 10ms hop};
+    
+        % Stack of Layers (Visual trick to look like a stack)
+        \node[conformer, above=1.2cm of frontend, dashed, draw=black!40] (layer_phantom) {};
+        \node[conformer, fill=white, draw=black!40, yshift=2pt, xshift=2pt] at (layer_phantom) {};
+        \node[conformer, fill=white, draw=black!40, yshift=4pt, xshift=4pt] at (layer_phantom) {};
+        
+        % The Main Encoder Block
+        \node[conformer, thick, above=1.2cm of frontend, fill=white] (encoder) {
+            \textbf{Streaming Conformer} \\ 
+            \textbf{Encoder} \\
+            \scriptsize $L=6$ Layers
+        };
+    
+        % CTC
+        \node[box, fill=mygreen, above=1.2cm of encoder] (ctc) {\textbf{CTC Head} \\ \scriptsize Linear + Softmax};
+    
+        % Output
+        \node[above=0.6cm of ctc, align=center, font=\small] (output) {Output Sequence \\ \texttt{"m ə n d a   m ə <blank>"}};
+    
+        % Connections Left
+        \draw[arrow] (audio) -- (frontend);
+        \draw[arrow] (frontend) -- node[midway, right, font=\scriptsize] {$\mathbf{X} \in \mathbb{R}^{T \times 80}$} (encoder);
+        \draw[arrow] (encoder) -- node[midway, right, font=\scriptsize] {$d_{model}=144$} (ctc);
+        \draw[arrow] (ctc) -- (output);
+    
+        % ==========================
+        % 2. RIGHT: Zoomed Layer Detail
+        % ==========================
+    
+        % Coordinate for the zoom area
+        \coordinate[right=3.5cm of encoder] (zoom_center);
+    
+        % Container for the detailed block
+        \node[draw=black!20, dashed, rounded corners, inner sep=15pt, fill=black!2] (detail_box) at (zoom_center) [minimum height=8.5cm, minimum width=4.5cm] {};
+        
+        % Header
+        \node[above=0.2cm] at (detail_box.north) {\textbf{Single Conformer Layer}};
+    
+        % Inside the Conformer Block (Standard Order)
+        
+        % Bottom Input to Layer
+        \node[below=0.2cm of detail_box.south, font=\scriptsize] (layer_in) {Input};
+    
+        % Feed Forward 1
+        \node[box, fill=white, above=0.5cm of layer_in.north] (ff1) {Feed Forward Module \\ \scriptsize $d_{ff} = 288$, Swish};
+        
+        % MHSA
+        \node[box, fill=white, above=0.5cm of ff1] (mhsa) {Multi-Head Self Attn \\ \scriptsize $H=4$, RelPos};
+    
+        % Conv Module
+        \node[box, fill=white, above=0.5cm of mhsa] (conv) {Convolution Module \\ \scriptsize Kernel=15, \textbf{Causal}};
+    
+        % Feed Forward 2
+        \node[box, fill=white, above=0.5cm of conv] (ff2) {Feed Forward Module \\ \scriptsize $d_{ff} = 288$};
+    
+        % Layer Norm
+        \node[box, minimum height=0.5cm, fill=white, above=0.5cm of ff2] (ln) {Layer Norm};
+    
+        % Connections inside
+        \draw[arrow] (layer_in) -- (detail_box.south) -- (ff1);
+        \draw[arrow] (ff1) -- (mhsa);
+        \draw[arrow] (mhsa) -- (conv);
+        \draw[arrow] (conv) -- (ff2);
+        \draw[arrow] (ff2) -- (ln);
+        \draw[arrow] (ln) -- (detail_box.north);
+    
+        % Residual connections (curved lines)
+        \draw[->, gray] ($(ff1.south) + (-1.4, -0.2)$) to[out=130, in=230] ($(ff1.north) + (-1.4, 0.2)$);
+        \draw[->, gray] ($(mhsa.south) + (-1.4, -0.2)$) to[out=130, in=230] ($(mhsa.north) + (-1.4, 0.2)$);
+        \draw[->, gray] ($(conv.south) + (-1.4, -0.2)$) to[out=130, in=230] ($(conv.north) + (-1.4, 0.2)$);
+        \node[font=\tiny, text=gray, rotate=90] at ($(mhsa.west) + (-0.4, 0)$) {Residuals};
+    
+        % ==========================
+        % 3. Zoom Lines
+        % ==========================
+        
+        \draw[dashed, black!40] (encoder.north east) -- (detail_box.north west);
+        \draw[dashed, black!40] (encoder.south east) -- (detail_box.south west);
+    
+        % ==========================
+        % 4. Annotation Table (Bottom Right)
+        % ==========================
+        
+        \node[right=0.2cm of detail_box.south east, anchor=south west, align=left, font=\scriptsize, text width=3cm] (specs) {
+            \textbf{Model Specs:}\\
+            \vspace{2pt}
+            Units: Char + $\langle$b$\rangle$ + $|$\\
+            Dropout: 0.1\\
+            Decoding: Greedy\\
+            Params: Streaming
+        };
+    
+    \end{tikzpicture}
+    } % End resizebox
+    \caption{Overview of the streaming Conformer-CTC architecture. The model processes 80-channel log-mel filterbank features using a stack of $L=6$ Conformer layers ($d_{model}=144, H=4$) with causal convolution, trained via CTC loss on character-level units.}
+    \label{fig:asr_architecture}
+\end{figure}

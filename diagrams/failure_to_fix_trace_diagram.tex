@@ -1,0 +1,32 @@
+%\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  font=\small,
+  box/.style={draw, rounded corners, inner sep=6pt, align=left},
+  good/.style={draw, rounded corners, inner sep=6pt, align=left, fill=black!6},
+  bad/.style={draw, rounded corners, inner sep=6pt, align=left, fill=black!10},
+  arrow/.style={-Latex, line width=0.6pt}
+]
+
+\node[box] (src) {\textbf{Source}:\ \ \texttt{ngòmòndò}};
+\node[box, below=of src] (ref) {\textbf{Reference}:\ \texttt{ngɔmɔndɔ}};
+
+\node[bad, below=of ref] (nn) {\textbf{Neural}:\ \ \ \ \texttt{ngɔmɔndɔ́dɔ́dɔ}\\
+\textit{structural repetition / invariant violation}};
+\node[good, below=of nn] (chd) {\textbf{CHD}:\ \ \ \ \ \ \texttt{ngɔmɔndɔ}\\
+\textit{valid skeleton, correct output}};
+
+\draw[arrow] (src) -- (ref);
+\draw[arrow] (ref) -- (nn);
+\draw[arrow] (nn) -- (chd);
+
+\node[align=left, right=14mm of nn, text width=0.45\linewidth] (note) {\small
+\textbf{What CHD prevents:}\\
+Neural can introduce non-local edits (insertions/repetitions).\\
+CHD rejects hypotheses whose stripped skeleton differs from the baseline.
+};
+
+\end{tikzpicture}
+%\caption{Example failure-to-fix trace. CHD prevents invariant-breaking neural outputs (e.g., repetitions) by falling back to the skeleton-preserving baseline.}
+%\label{fig:failure_fix_trace}
+%\end{figure}

@@ -1,0 +1,45 @@
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[
+  font=\small,
+  arrow/.style={-Latex, line width=0.6pt},
+  tick/.style={line width=0.6pt},
+  label/.style={align=center}
+]
+
+% Axis line
+\draw[arrow] (0,0) -- (12,0) node[right] {Edit distance (ED)};
+
+% Ticks
+\draw[tick] (2,0.15) -- (2,-0.15) node[below=3mm] {\textbf{0}};
+\draw[tick] (5,0.15) -- (5,-0.15) node[below=3mm] {\textbf{1}};
+\draw[tick] (8,0.15) -- (8,-0.15) node[below=3mm] {\textbf{2}};
+\draw[tick] (11,0.15) -- (11,-0.15) node[below=3mm] {\textbf{3+}};
+
+% Regions
+\node[label, above=6mm of {([xshift=-2mm]2,0)}] (em) {Exact match\\(EM)};
+\node[label, above=6mm of {([xshift=-2mm]5,0)}] (nm) {Near-miss\\(often diacritics)};
+\node[label, above=6mm of {([xshift=-2mm]9,0)}] (se) {Structural / large\\errors};
+
+% Brackets (approx)
+\draw[tick] (0.5,0.6) -- (0.5,0.9);
+\draw[tick] (3.5,0.6) -- (3.5,0.9);
+\draw[arrow] (0.5,0.75) -- (3.5,0.75);
+
+\draw[tick] (3.8,0.6) -- (3.8,0.9);
+\draw[tick] (6.2,0.6) -- (6.2,0.9);
+\draw[arrow] (3.8,0.75) -- (6.2,0.75);
+
+\draw[tick] (6.5,0.6) -- (6.5,0.9);
+\draw[tick] (11.0,0.6) -- (11.0,0.9);
+\draw[arrow] (6.5,0.75) -- (11.0,0.75);
+
+\node[align=left, below=12mm of {(6,0)} , text width=0.9\linewidth] (note) {\small
+\textbf{Interpretation:} Char-map can have high $\Pr(\mathrm{ED}\le2)$ while EM remains low because many mistakes are diacritic-only.
+CER averages both diacritic and structural deviations, hence CHD reduces CER by suppressing rare large errors.
+};
+
+\end{tikzpicture}
+\caption{Metric sensitivity. Exact match focuses on ED=0, near-miss rates tolerate small edits (often diacritics), and large ED reflects structural failures.}
+\label{fig:metric_sensitivity}
+\end{figure}

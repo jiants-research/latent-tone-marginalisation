@@ -1,0 +1,55 @@
+%\begin{figure}[t]
+\centering
+
+% Scale the diagram to not exceed \linewidth
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[
+  node distance=10mm and 16mm,
+  box/.style={draw, rounded corners, align=center, inner sep=6pt},
+  smallbox/.style={draw, rounded corners, align=center, inner sep=4pt},
+  decision/.style={diamond, draw, aspect=2.0, align=center, inner sep=2pt},
+  arrow/.style={-Latex, line width=0.6pt},
+  note/.style={align=left, inner sep=0pt}
+]
+
+% Nodes
+\node[box] (x) {Input\\$x$};
+
+\node[box, right=of x] (cm) {Char-map\\$y_{\mathrm{cm}}=f(x)$};
+\node[box, below=of cm] (nn) {Neural decoder\\$y_{\mathrm{nn}}\sim P_\theta(\cdot\mid x)$};
+
+\node[smallbox, right=of cm] (phi_cm) {Skeleton\\$\phi(y_{\mathrm{cm}})$};
+\node[smallbox, right=of nn] (phi_nn) {Skeleton\\$\phi(y_{\mathrm{nn}})$};
+
+\node[decision, right=14mm of phi_nn] (check)
+{$\phi(y_{\mathrm{nn}})=\phi(y_{\mathrm{cm}})$?};
+
+\node[box, right=18mm of check] (accept) {Accept\\$\hat y=y_{\mathrm{nn}}$};
+\node[box, below=of accept] (fallback) {Fallback\\$\hat y=y_{\mathrm{cm}}$};
+
+% Arrows
+\draw[arrow] (x) -- (cm);
+\draw[arrow] (x) |- (nn);
+
+\draw[arrow] (cm) -- (phi_cm);
+\draw[arrow] (nn) -- (phi_nn);
+
+\draw[arrow] (phi_nn) -- (check);
+\draw[arrow] (phi_cm) |- (check);
+
+\draw[arrow] (check) -- node[above, note]{YES} (accept);
+\draw[arrow] (check) -- node[right, note]{NO} (fallback);
+
+\end{tikzpicture}%
+} % end resizebox
+
+% Optional annotation (kept OUTSIDE the tikzpicture so it won't clash with \caption)
+\vspace{0.5ex}
+\begin{minipage}{\linewidth}
+\small \textbf{CHD idea:} enforce a transliteration invariant by verifying the neural hypothesis.
+If violated, revert to the deterministic skeleton-preserving baseline.
+\end{minipage}
+
+\caption{Invariant-preserving constrained hybrid decoding (CHD). The neural hypothesis is accepted only if it preserves the segmental skeleton of the char-map output under $\phi(\cdot)$.}
+\label{fig:chd_flow}
+%\end{figure}

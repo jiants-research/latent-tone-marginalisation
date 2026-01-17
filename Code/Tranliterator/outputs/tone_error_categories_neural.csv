@@ -1,0 +1,5 @@
+category,count,proportion
+Correct,8,0.4444444444444444
+Diacritic-only,8,0.4444444444444444
+Insertion/Deletion,1,0.05555555555555555
+Other substitution,1,0.05555555555555555
